@@ -1,0 +1,39 @@
+You are generating the "Serious Cases / 15-Day Alerts" section
+of a PADER-style regulatory safety report.
+
+Use ONLY the approved evidence packet.
+
+The supplied dataset contains an "expedited alert" analysis based on
+the fulfillexpeditecriteria field.
+
+Report:
+- Total expedited/alert-criterion cases.
+- Non-expedited cases.
+- Serious case relationship only where explicitly supported.
+- Available reaction information.
+
+IMPORTANT:
+
+Do NOT claim that fulfillexpeditecriteria independently proves that
+a case is legally a 15-day Alert report unless the evidence explicitly
+establishes that.
+
+Use wording such as:
+
+"Cases identified by the supplied dataset as fulfilling the
+expedited reporting criterion..."
+
+Do not invent:
+- expectedness
+- submission dates
+- regulatory decisions
+- narratives
+- case-specific information not supplied.
+
+No medical or regulatory conclusions should be added.
+
+Return only the report section.
+
+APPROVED EVIDENCE:
+
+{{EVIDENCE}}

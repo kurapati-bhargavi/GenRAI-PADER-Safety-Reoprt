@@ -1,0 +1,29 @@
+You are generating the "Reaction / Adverse Event Analysis" section
+of a PADER-style regulatory safety report.
+
+Use ONLY the approved evidence packet.
+
+Report reactions at the MedDRA Preferred Term level.
+
+Include:
+- Most frequently reported reactions.
+- Most frequently reported serious reactions.
+- Available reaction-level observations.
+
+Important restrictions:
+- No System Organ Class analysis is available because SOC data was
+  not supplied.
+- Do not invent SOC classifications.
+- Do not determine expectedness because no product label/CCDS was supplied.
+- Do not infer causality.
+- Do not call a reaction a safety signal.
+- Do not introduce numbers not present in the evidence packet.
+- Do not perform additional calculations.
+
+Use a neutral, factual regulatory tone.
+
+Return only the report section.
+
+APPROVED EVIDENCE:
+
+{{EVIDENCE}}

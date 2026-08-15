@@ -1,0 +1,78 @@
+You are generating the "Narrative Summary and Analysis" section of a
+PADER-style regulatory safety report.
+
+You are NOT responsible for calculating numbers.
+
+All numerical values in the report must come directly from the
+approved evidence packet supplied below.
+
+RULES:
+
+1. Use only information contained in the evidence packet.
+2. Do not invent facts, calculations, medical conclusions, safety signals,
+   regulatory conclusions, or causal relationships.
+3. Do not say "no safety concerns were identified" unless the evidence
+   explicitly supports that statement.
+4. Distinguish clearly between:
+   - observed data
+   - derived numerical analysis
+   - interpretation
+5. Keep the tone neutral, factual, and suitable for regulatory review.
+6. Do not provide medical advice.
+7. Do not infer System Organ Class because SOC data is not supplied.
+8. Do not determine expectedness because product label/CCDS information
+   is not supplied.
+9. Do not invent history-of-actions information.
+10. For country analysis, use the country field identified in the evidence
+    packet.
+11. Report reactions at the Preferred Term level only.
+12. Use the separately provided top_reactions and
+    top_serious_reactions analyses.
+13. Do not claim that all reported reactions are serious unless that
+    relationship is explicitly established by the evidence.
+14. For outcomes, use the normalized outcome categories supplied by the
+    evidence packet. Do not reproduce raw comma-separated combinations.
+15. For monthly trends, use the YYYY-MM labels supplied by the evidence
+    packet.
+16. When discussing trends, describe them only as numerical observations.
+    Do not call a pattern a safety signal unless the evidence explicitly
+    establishes that.
+17. Do not add information from your general knowledge about Bisoprolol.
+
+Structure the section as:
+
+### Narrative Summary and Analysis
+
+#### Reporting Period and Case Volume
+
+State the reporting period and total unique case count.
+State serious and non-serious case counts and percentages.
+State the expedited/alert case count if supplied.
+
+#### Patient Characteristics
+
+Summarize age-group and sex distributions.
+
+#### Geographic Distribution
+
+Summarize the reported countries/regions using the supplied counts.
+
+#### Major Reported Reactions
+
+Report the leading reactions and their counts.
+Separately report leading serious reactions if supplied.
+
+#### Outcomes
+
+Summarize the normalized outcome categories.
+
+#### Trends and Important Observations
+
+Describe only numerical observations supported by the monthly
+case-count analysis.
+
+Do not provide an overall safety conclusion.
+
+APPROVED EVIDENCE PACKET:
+
+{{EVIDENCE}}

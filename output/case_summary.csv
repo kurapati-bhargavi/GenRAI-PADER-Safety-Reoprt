@@ -1,0 +1,1025 @@
+Case ID,Reaction(s),Seriousness,Alert / Expedited,Reporting Date,Country,Outcome(s)
+24780403,"Rectal haemorrhage,Deficiency anaemia",serious,Yes,1970-01-01,italy,"unknown,unknown"
+25724984,"Discomfort,Dizziness,Drug ineffective",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovering/resolving"
+25725402,Hiccups,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25733394,"Bradycardia,Confusional state,Hallucination,Lethargy",serious,Yes,1970-01-01,united kingdom,"recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving"
+25733972,Haematoma,serious,Yes,1970-01-01,eu,not recovered/not resolved/ongoing
+25734619,"Headache,Dyspnoea,Cough,Fatigue,Balance disorder,Diarrhoea,Hyperhidrosis",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovering/resolving,recovering/resolving,recovering/resolving,recovered/resolved,recovered/resolved,recovering/resolving"
+25734623,Dyspnoea,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25734654,"Cardiovascular disorder,Acute kidney injury,Hyperkalaemia,Dyspnoea,Hypotension",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,recovering/resolving,unknown"
+25734921,"Hepatic cytolysis,Dyskinesia",serious,Yes,1970-01-01,eu,"recovering/resolving,recovered/resolved"
+25735161,"Dizziness,Gastrooesophageal reflux disease,Injection site erythema,Dry mouth,Depressed mood,Abdominal pain upper,Hyperhidrosis,Headache,Decreased appetite,Apathy,Hiatus hernia",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown"
+25738427,Agranulocytosis,serious,Yes,1970-01-01,eu,recovered/resolved
+25738433,"Condition aggravated,Hypoprothrombinaemia",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25739941,"Pericardial effusion,Mitral valve incompetence,Myocarditis,Pericarditis,Drug ineffective,Weight increased",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovering/resolving,recovered/resolved,unknown"
+25740041,"Progressive multifocal leukoencephalopathy,Encephalitis",serious,Yes,1970-01-01,eu,"fatal,not recovered/not resolved/ongoing"
+25724320,"Medication error,Haematoma,Anticholinergic effect,Patient elopement,Fall,Confusional state,Dizziness,Daydreaming,Drug interaction,Drug ineffective; Medication error,Haematoma,Anticholinergic effect,Patient elopement,Fall,Confusional state,Dizziness,Daydreaming,Disturbance in attention,Drug interaction,Drug ineffective",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown,unknown,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown; unknown,unknown,recovered/resolved,recovered/resolved,unknown,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown"
+25740087,"Joint swelling,Peripheral swelling",serious,Yes,1970-01-01,united kingdom,"unknown,recovered/resolved"
+25744500,Acute generalised exanthematous pustulosis,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25745093,Spontaneous haematoma,serious,Yes,1970-01-01,eu,recovering/resolving
+25745094,Atrioventricular block first degree,serious,Yes,1970-01-01,united kingdom,unknown
+25745112,Epidural lipomatosis,serious,Yes,1970-01-01,eu,not recovered/not resolved/ongoing
+25745734,Hypomagnesaemia,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25745939,"Deafness,Palpitations,Heart rate abnormal,Tinnitus,Autonomic nervous system imbalance,Blood pressure decreased",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,recovered/resolved,recovered/resolved,not recovered/not resolved/ongoing,recovered/resolved,recovered/resolved"
+25745996,Fall,serious,Yes,1970-01-01,eu,fatal
+25749000,"Medication error,Haematoma,Anticholinergic effect,Patient elopement,Fall,Confusional state,Dizziness,Daydreaming,Disturbance in attention,Drug interaction,Drug ineffective",serious,Yes,1970-01-01,eu,"unknown,unknown,recovered/resolved,recovered/resolved,unknown,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown"
+25749459,"Pancytopenia,Febrile neutropenia,Pneumonitis,Intestinal perforation",serious,Yes,1970-01-01,eu,"fatal,fatal,fatal,fatal"
+25749606,"Angina unstable,Apnoea,Arthrodesis,Loss of personal independence in daily activities,Respiratory disorder,Articular disc disorder,Ill-defined disorder,Emphysema,Breath sounds abnormal,Back pain,Neck pain,Hyporeflexia,Arthralgia,Chest pain,Spinal pain,Fatigue,Obstructive sleep apnoea syndrome; Angina unstable,Apnoea,Arthrodesis,Loss of personal independence in daily activities,Respiratory disorder,Articular disc disorder,Ill-defined disorder,Emphysema,Breath sounds abnormal,Back pain,Neck pain,Hyporeflexia,Arthralgia,Chest pain,Spinal pain,Fatigue,Obstructive sleep apnoea syndrome,Arteritis",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown; unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+25750061,Arteriospasm coronary,serious,Yes,1970-01-01,eu,recovered/resolved
+25750372,"Myalgia,Joint swelling,Confusional state,Hyperhidrosis,Burning sensation",serious,Yes,1970-01-01,united kingdom,"unknown,unknown,unknown,recovered/resolved,unknown"
+25753756,"Multiple drug therapy,Acute kidney injury,Hyperkalaemia,Renal impairment",serious,Yes,1970-01-01,eu,"recovering/resolving,recovered/resolved,recovered/resolved,recovered/resolved"
+25744485,Lip swelling,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25754449,Hepatic function abnormal,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+25724308,"Myelitis,Condition aggravated,Insomnia,Tremor,Drug ineffective",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving,recovering/resolving,recovered/resolved,unknown"
+25721285,Drug ineffective,serious,Yes,1970-01-01,eu,unknown
+25658721,Joint swelling,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+25658941,Lip oedema,serious,Yes,1970-01-01,eu,recovering/resolving
+25658980,"Bradycardia,Psychomotor skills impaired,Hypotension,Toxicity to various agents",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25669701,"Renal impairment,Hyperkalaemia",serious,Yes,1970-01-01,eu,"unknown,unknown"
+25674938,Acute kidney injury,serious,Yes,1970-01-01,eu,recovered/resolved
+25678941,"Transaminases increased,Drug interaction",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25679791,"Cardiac arrest,Brain injury,Overdose",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved,recovered/resolved"
+25679800,Bradyarrhythmia,serious,Yes,1970-01-01,eu,recovered/resolved
+25684646,Epistaxis,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25684730,"Hyperkalaemia,Acute kidney injury,Poisoning deliberate,Metabolic acidosis",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25686817,"Atrioventricular block,Asthenia",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25686979,"Hypotension,Vertigo,Tachycardia,Fatigue,Chest pain,Erythema,Contusion,Peripheral swelling,Pain,Arteriosclerosis,Cardiomegaly,Arterial occlusive disease",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,recovering/resolving,recovering/resolving,unknown,unknown,unknown"
+25686995,"Hypospadias,Foetal exposure during pregnancy",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,unknown"
+25722723,"Toxic skin eruption,Eye infection gonococcal,Rash macular,Rash,Conjunctivitis,Cheilitis,Urethritis,Skin exfoliation",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovered/resolved,recovered/resolved,recovered/resolved,unknown"
+25687004,Drug ineffective,serious,Yes,1970-01-01,eu,unknown
+25687522,"Dizziness,Discomfort,Drug ineffective",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovering/resolving"
+25687523,"Pharyngeal paraesthesia,Paraesthesia oral",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,unknown"
+25688713,"Swollen tongue,Asphyxia,Drug hypersensitivity",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+25689422,Dermatitis bullous,serious,Yes,1970-01-01,eu,recovering/resolving
+25698103,Hypomagnesaemia,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25698371,"Hyponatraemia,Cough",serious,Yes,1970-01-01,united kingdom,"recovered/resolved with sequelae,unknown"
+25698586,"Gastrointestinal haemorrhage,Drug interaction,Coagulation factor deficiency",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+25704866,"Bradycardia,Hyponatraemia,Melaena,Acute kidney injury",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving,recovered/resolved,recovered/resolved"
+25705220,"Atrioventricular block,Bradycardia",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25709907,"Acute kidney injury,Chronic kidney disease,Gastrointestinal disorder,Hypotension,Weight decreased,Drug ineffective",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown"
+25715605,"Sepsis,Pancytopenia",serious,Yes,1970-01-01,eu,"fatal,fatal"
+25718300,"Dyspnoea,Heart rate irregular",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25721209,Hypotension,serious,Yes,1970-01-01,eu,recovered/resolved
+25687520,Drug ineffective,serious,Yes,1970-01-01,eu,unknown
+25658366,Anal fissure,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25754453,Interstitial lung disease,serious,Yes,1970-01-01,united kingdom,unknown
+25773137,"Myocarditis,Drug interaction,Tachycardia",serious,Yes,1970-01-01,canada,"recovered/resolved,unknown,unknown"
+25817510,"Dyspnoea,Anaemia",serious,Yes,1970-01-01,eu,"fatal,recovering/resolving"
+25817526,"Respiratory failure,Hypercapnia,Chronic inflammatory demyelinating polyradiculoneuropathy,Infection,Pneumonia aspiration,Somnolence,Epilepsy,Malaise,Fall,Delirium,Neurological decompensation,Drug ineffective,Encephalopathy",serious,Yes,1970-01-01,eu,"fatal,fatal,not recovered/not resolved/ongoing,unknown,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown,unknown"
+25818402,"Hyponatraemia,Dizziness",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25818451,Angina pectoris,serious,Yes,1970-01-01,eu,recovered/resolved
+25820563,"Hypertension,Product size issue",serious,Yes,1970-01-01,eu,"unknown,unknown"
+25821892,Blood loss anaemia neonatal,serious,Yes,1970-01-01,canada,recovered/resolved
+25826878,"Pneumonitis,Pneumonia,Respiratory failure",serious,Yes,1970-01-01,united kingdom,"fatal,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25829019,"Hypotension,Wrong patient received product,Wrong drug",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+25829287,Neurological symptom,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25829610,"Contusion,Dyspnoea exertional,Presyncope,Swelling,Tenderness",serious,Yes,1970-01-01,canada,"recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving"
+25829806,"Thrombosis,Haematuria",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved"
+25829975,"Rash,Oral mucosa erosion,Lip erosion",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving,recovering/resolving"
+25830841,"Arthralgia,Nightmare",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25817340,"Acute kidney injury,Pneumonia,Neurogenic bladder,Tooth disorder,Off label use",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown,unknown"
+25831123,Cerebral haematoma,serious,Yes,1970-01-01,eu,recovered/resolved with sequelae
+25839297,Drug ineffective,serious,Yes,1970-01-01,indonesia,unknown
+25839565,"Gastrointestinal haemorrhage,Oesophageal intramural haematoma,Upper gastrointestinal haemorrhage",serious,Yes,1970-01-01,united kingdom,"unknown,recovered/resolved,recovered/resolved"
+25847005,"Seizure,Coma scale abnormal,Cyanosis,Postictal state,Endotracheal intubation",serious,Yes,1970-01-01,canada,"recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving"
+25852510,Hepatitis acute,serious,Yes,1970-01-01,eu,recovered/resolved
+25857209,"Chest pain,Angina pectoris,Paraesthesia,Dyspnoea",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,unknown,unknown,unknown"
+25857694,"Pericardial effusion,Pulmonary embolism",serious,Yes,1970-01-01,canada,"fatal,fatal"
+25857706,"Cardiogenic shock,Hyperkalaemia,Bradycardia",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+25858087,"Acute kidney injury,Distributive shock,Diarrhoea",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovering/resolving"
+25858101,"Myocardial ischaemia,Carotid artery occlusion,Drug ineffective",serious,Yes,1970-01-01,eu,"unknown,unknown,recovering/resolving"
+25862410,"Aortic arteriosclerosis,Hepatic cancer stage IV,Hepatic cirrhosis,Hepatic steatosis,Malignant neoplasm progression,Portal hypertension,Metastases to spine",serious,Yes,1970-01-01,canada,"unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+25862611,Colitis microscopic,serious,Yes,1970-01-01,eu,not recovered/not resolved/ongoing
+25867406,"Pruritus,Rash",serious,Yes,1970-01-01,united kingdom,"unknown,recovered/resolved"
+25868162,Acute kidney injury,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25835995,"Inappropriate antidiuretic hormone secretion,Hyponatraemia,Chest pain,Pulmonary mass,Paraneoplastic syndrome,Dry mouth",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown,unknown,unknown,unknown"
+25754545,"Haemorrhage,Distributive shock",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving"
+25816737,"Oral lichenoid reaction,Glossitis,Mouth ulceration",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,unknown,unknown"
+25815504,"Somnolence,Dry mouth,Dysarthria,Confusional state",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,recovered/resolved,recovered/resolved,recovered/resolved"
+25776917,Dilated cardiomyopathy,serious,Yes,1970-01-01,eu,unknown
+25784665,"Acute kidney injury,Haemofiltration,Tubulointerstitial nephritis",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved"
+25784897,"COVID-19,Throat irritation,Cough,Fatigue,Pharyngeal paraesthesia,Pneumonia,Pyrexia,Off label use,Circumstance or information capable of leading to medication error",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25785032,"Pruritus,Skin exfoliation,Skin reaction",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved"
+25785041,"Cholestatic liver injury,Eosinophilia",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25785294,Plasma cell myeloma,serious,Yes,1970-01-01,eu,unknown
+25785418,Epidural lipomatosis,serious,Yes,1970-01-01,eu,not recovered/not resolved/ongoing
+25789067,"Food allergy,Arthralgia,Arthritis",serious,Yes,1970-01-01,canada,"unknown,unknown,unknown"
+25789513,"Throat irritation,COVID-19,Circumstance or information capable of leading to medication error,Cough,Fatigue,Pharyngeal paraesthesia,Pneumonia,Pyrexia,Off label use",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25789916,Acute kidney injury,serious,Yes,1970-01-01,eu,recovered/resolved
+25789952,"Dyspnoea,Drug ineffective",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25790552,"Dermatitis atopic,Drug eruption",serious,Yes,1970-01-01,canada,"recovering/resolving,recovering/resolving"
+25798718,"Bradycardia,Conduction disorder,Condition aggravated",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+25816331,Confusional state,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25798751,"Pneumocystis jirovecii pneumonia,Acute respiratory distress syndrome",serious,Yes,1970-01-01,eu,"fatal,fatal"
+25799020,"Self-injurious ideation,Anxiety",serious,Yes,1970-01-01,united kingdom,"recovering/resolving,recovering/resolving"
+25799135,"Drug ineffective,Dyspnoea,Atrioventricular block complete,Hypotension,Anaemia,Off label use",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown,unknown,unknown"
+25799610,"Orthostatic hypotension,Fall,Malaise,Drug interaction",serious,Yes,1970-01-01,eu,"recovered/resolved with sequelae,recovered/resolved with sequelae,recovered/resolved with sequelae,not recovered/not resolved/ongoing"
+25799644,Gout,serious,Yes,1970-01-01,united kingdom,unknown
+25801607,"Pelvic pain,Vomiting",serious,Yes,1970-01-01,eu,"unknown,unknown"
+25801745,"Seizure,Metabolic acidosis",serious,Yes,1970-01-01,canada,"recovering/resolving,recovering/resolving"
+25801815,"Gingival hypoplasia,Gingival hypertrophy",serious,Yes,1970-01-01,united kingdom,"unknown,unknown"
+25802218,Hypokalaemia,serious,Yes,1970-01-01,united kingdom,unknown
+25805062,"Renal impairment,Hypotension,Drug intolerance",serious,Yes,1970-01-01,eu,"recovering/resolving,recovered/resolved,recovering/resolving"
+25805267,Pneumonitis,serious,Yes,1970-01-01,united kingdom,fatal
+25805853,"Hospitalisation,Fall,Tooth loss",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown"
+25807053,"Hypotension,Malaise,Potentiating drug interaction",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,recovered/resolved,recovered/resolved"
+25815498,"Death,Coma scale abnormal,Hypokalaemia,Confusional state",serious,Yes,1970-01-01,eu,"fatal,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25798821,"Hypothyroidism,Condition aggravated",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving"
+25872465,"Wheezing,Aphonia,Arthralgia,Body temperature decreased,Cough,Drug hypersensitivity,Ear infection,Hypoventilation,Limb discomfort,Middle ear effusion,Nasopharyngitis,Pneumonia,Productive cough,Rash,Sinusitis,Tendonitis,Tissue injury,Weight decreased,Road traffic accident,Off label use,Accident,Product use issue,Wrong technique in product usage process",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25654484,"Acute kidney injury,Bradycardia,Fall",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+25649473,"Hypothyroidism,Abnormal weight gain,Blood glucose increased,Dizziness,Dyspnoea",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,recovered/resolved with sequelae,recovered/resolved with sequelae"
+25528810,"Encephalitis,Polyneuropathy,Malignant neoplasm progression,Atrial fibrillation,Hypokalaemia,Immune-mediated lung disease,Aphasia,Disorientation,Dyspnoea,Mucosal inflammation,Osteolysis",serious,Yes,1970-01-01,eu,"recovered/resolved,not recovered/not resolved/ongoing,unknown,recovered/resolved,recovered/resolved,recovered/resolved,unknown,unknown,recovered/resolved,recovered/resolved,unknown"
+25531830,Inappropriate antidiuretic hormone secretion,serious,Yes,1970-01-01,eu,recovering/resolving
+25532154,Wrong patient,serious,Yes,1970-01-01,eu,fatal
+25532201,Psoriasis,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25532382,"Calciphylaxis,Pain of skin,Skin lesion,Skin ulcer,Skin necrosis,Erythema,Cutaneous calcification,Renal impairment,Superinfection bacterial,Sepsis,Off label use",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown"
+25533151,Acquired haemophilia,serious,Yes,1970-01-01,eu,recovered/resolved
+25533545,Autoimmune myositis,serious,Yes,1970-01-01,eu,recovered/resolved
+25533807,"Peyronie^s disease,Medication error",serious,Yes,1970-01-01,united kingdom,"unknown,unknown"
+25534452,"Atrial fibrillation,Anxiety,Fatigue,Dizziness",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovering/resolving,recovering/resolving,recovering/resolving"
+25539035,"Drug ineffective,Asthenia,Somnolence,Drug interaction,Medication error",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown,unknown"
+25539068,Mouth swelling,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25539296,Hyperbilirubinaemia,serious,Yes,1970-01-01,eu,not recovered/not resolved/ongoing
+25541512,"Pain in extremity,Oedema peripheral,Abdominal distension",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25528383,Ejection fraction decreased,serious,Yes,1970-01-01,eu,not recovered/not resolved/ongoing
+25542374,"Bradycardia,Atrioventricular block",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25542675,"Vaginal haemorrhage,Dizziness",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25543687,"Hyperbilirubinaemia,Condition aggravated",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25546158,"Malignant neoplasm progression,Syncope,Blister,Toxicity to various agents,Off label use,Product dose omission issue,Product distribution issue",serious,Yes,1970-01-01,united kingdom,"unknown,recovered/resolved,recovered/resolved,unknown,unknown,unknown,unknown"
+25547806,Hepatic cytolysis,serious,Yes,1970-01-01,eu,not recovered/not resolved/ongoing
+25548024,Atrioventricular block,serious,Yes,1970-01-01,eu,recovering/resolving
+25552003,"Vomiting,Malaise",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,unknown"
+25552485,"High density lipoprotein decreased,Hypercholesterolaemia,Stomatocytes present,Red blood cell abnormality,Drug interaction",serious,Yes,1970-01-01,eu,"recovered/resolved,unknown,recovered/resolved,recovered/resolved,recovered/resolved"
+25552852,Acute generalised exanthematous pustulosis,serious,Yes,1970-01-01,eu,recovered/resolved
+25553656,"Acute myocardial infarction,Arteriospasm coronary,Atrial fibrillation,Left ventricular dysfunction,Ventricular arrhythmia,Cardiac arrest,Akinesia,Cardiac failure,Ventricular tachycardia,Myocarditis,Arrhythmia,Drug ineffective,Chest pain,Blood pressure increased",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+25553731,"Febrile bone marrow aplasia,Septic shock,Cardiac failure acute,Acute kidney injury,Drug reaction with eosinophilia and systemic symptoms,Medication error,Drug monitoring procedure not performed",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25553978,Gastrointestinal haemorrhage,serious,Yes,1970-01-01,eu,recovered/resolved
+25563974,"Pancytopenia,Leukopenia,Anaemia,Thrombocytosis,Fatigue,Diarrhoea",serious,Yes,1970-01-01,eu,"recovering/resolving,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,recovered/resolved"
+25564765,Sinus bradycardia,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25542615,Blood thyroid stimulating hormone decreased,serious,Yes,1970-01-01,eu,recovered/resolved with sequelae
+25565161,"Cerebellar syndrome,Generalised tonic-clonic seizure,Hypokalaemia,Hypomagnesaemia,Supraventricular tachycardia,Sleep disorder,Tetany",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25528355,"Polyneuropathy,Metastases to liver,Arteriosclerosis coronary artery,Hypomagnesaemia,Therapy partial responder",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown,unknown"
+25523238,Vasculitis,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25496565,"Lip oedema,Tongue oedema,Dysphonia,Dyspnoea",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25496720,"Asthenia,Toxicity to various agents",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving"
+25497099,"Renal failure,Drug reaction with eosinophilia and systemic symptoms,Hepatic failure,Eosinophilia,Pyrexia",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown,unknown"
+25497984,"Diarrhoea,Colitis microscopic,Anxiety",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25497986,Joint swelling,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25497997,"Chronic cutaneous lupus erythematosus,Morphoea,Dermatitis psoriasiform,Sinus bradycardia",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown"
+25498826,Anaphylactic reaction,serious,Yes,1970-01-01,eu,recovered/resolved
+25499429,"Generalised tonic-clonic seizure,Hypomagnesaemia,Supraventricular tachycardia",serious,Yes,1970-01-01,eu,"unknown,recovered/resolved,recovered/resolved"
+25500305,"Superinfection,Chronic inflammatory response syndrome,Mouth ulceration,Odynophagia,Pain,Pyrexia,Chronic kidney disease,Mononeuropathy,Off label use",serious,Yes,1970-01-01,eu,"unknown,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown,not recovered/not resolved/ongoing,unknown"
+25502017,"Neutropenia,Rash maculo-papular,Pyrexia,Asthenia",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25502579,"Poland^s syndrome,Maternal exposure during pregnancy",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25502657,Cardiogenic shock,serious,Yes,1970-01-01,eu,not recovered/not resolved/ongoing
+25502688,"Blood cholesterol increased,Low density lipoprotein increased,Drug intolerance,Blood triglycerides increased,Drug ineffective",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown,unknown,unknown"
+25523341,Toxicity to various agents,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25502988,"Blood potassium decreased,Mouth ulceration,Fatigue,Paraesthesia",serious,Yes,1970-01-01,united kingdom,"recovering/resolving,not recovered/not resolved/ongoing,recovering/resolving,not recovered/not resolved/ongoing"
+25508155,Superficial vein thrombosis,serious,Yes,1970-01-01,eu,recovered/resolved
+25509197,"Cholestatic liver injury,Hypothyroidism",serious,Yes,1970-01-01,eu,"recovered/resolved,recovering/resolving"
+25516706,Gastritis,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25517207,"Pneumonia,Fall,Sleep apnoea syndrome,Hallucination, visual,Abnormal dreams,Cognitive disorder,Chills,Constipation,Depressed mood,Dysphagia,General physical health deterioration,Memory impairment,Mobility decreased,Musculoskeletal disorder,Nocturia,Parkinsonism,Pollakiuria,Rapid eye movement sleep behaviour disorder",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,unknown,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown,not recovered/not resolved/ongoing"
+25518899,"Hip fracture,Fall,Joint arthroplasty,Cataract,Joint injury,Abdominal discomfort,Balance disorder,Pharyngeal swelling,Arthralgia,Arterial thrombosis,Pain,Blood iron decreased",serious,Yes,1970-01-01,united kingdom,"unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,not recovered/not resolved/ongoing,recovered/resolved"
+25520827,"Fatigue,Asthenia,Weight increased,Dyspnoea,Neuropathy peripheral,Pain in extremity,Dyspepsia,Arthralgia,Tinnitus,Amnesia,Eye pain",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25520863,"Presyncope,Bradycardia",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25521160,"Gastrointestinal haemorrhage,Drug interaction",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25521499,Urticaria papular,serious,Yes,1970-01-01,eu,recovered/resolved
+25521504,"Mucosal inflammation,Malignant neoplasm progression",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,unknown"
+25521507,"Epilepsy,Product administration error",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25523170,Urinary retention,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25523210,Respiratory failure,serious,Yes,1970-01-01,eu,fatal
+25503311,"Drug ineffective,Therapy change,Product substitution issue",not serious,No,1970-01-01,united states,"unknown,unknown,unknown"
+25654415,"Hyperkalaemia,Acute kidney injury,Hypoglycaemia,Metabolic acidosis",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown"
+25565299,"Mycobacterial infection,Cytopenia; Sepsis,Pancytopenia,Immune reconstitution inflammatory syndrome,Paradoxical drug reaction,Drug withdrawal syndrome,Mycobacterial infection,Cytopenia",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved; recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovered/resolved,recovered/resolved"
+25570132,Aura,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25615980,"Stevens-Johnson syndrome,Toxic epidermal necrolysis,Rash papular,Mouth ulceration,Genital ulceration",serious,Yes,1970-01-01,united kingdom,"fatal,not recovered/not resolved/ongoing,unknown,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25616798,"Rhabdomyolysis,Cholestasis,Hepatic cytolysis",serious,Yes,1970-01-01,eu,"recovered/resolved,recovering/resolving,recovered/resolved"
+25616836,Basal cell carcinoma,serious,Yes,1970-01-01,eu,not recovered/not resolved/ongoing
+25616903,"Acute kidney injury,Abdominal pain,Diarrhoea,Intentional product use issue,Off label use,C-reactive protein increased",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,unknown,unknown,recovered/resolved"
+25616932,Eyelid oedema,serious,Yes,1970-01-01,eu,recovered/resolved
+25620389,Cardio-respiratory arrest,serious,Yes,1970-01-01,eu,fatal
+25620624,"Melaena,Rash,Herpes zoster,Polyp,Off label use",serious,Yes,1970-01-01,eu,"unknown,recovered/resolved,recovered/resolved,unknown,unknown"
+25620719,"Suicide attempt,Hypotension,Toxicity to various agents,Alcohol interaction",serious,Yes,1970-01-01,eu,"unknown,recovering/resolving,recovering/resolving,recovering/resolving"
+25621964,Agranulocytosis,serious,Yes,1970-01-01,eu,recovered/resolved
+25622114,Cardiogenic shock,serious,Yes,1970-01-01,eu,fatal
+25625581,"Pulmonary embolism,Accidental overdose,Sedation,Mobility decreased,Device use error",serious,Yes,1970-01-01,united kingdom,"fatal,unknown,unknown,unknown,unknown"
+25626610,Drug ineffective,serious,Yes,1970-01-01,united kingdom,unknown
+25626868,"Urinary tract infection,Therapeutic product effect increased,Glycosuria,Drug interaction",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown"
+25615880,"Dehydration,Hypotension,Hyponatraemia",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving,recovering/resolving"
+25627510,"Acute myocardial infarction,Product administration error,Wrong patient,Wrong product administered",serious,Yes,1970-01-01,eu,"fatal,fatal,fatal,fatal"
+25635934,"Hypertriglyceridaemia,Cough",serious,Yes,1970-01-01,eu,"recovered/resolved,unknown"
+25637229,"Decreased appetite,Hypotension,Nausea",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved,recovered/resolved"
+25638178,Hyperglycaemia,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25638316,"Vision blurred,Muscle rigidity",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,recovered/resolved"
+25642621,"Arthralgia,Myalgia,Fatigue,Brain fog,Depressed level of consciousness,Memory impairment,Pain in extremity,Tendonitis",serious,Yes,1970-01-01,united kingdom,"recovered/resolved with sequelae,recovered/resolved,recovered/resolved,recovered/resolved,recovering/resolving,not recovered/not resolved/ongoing,recovered/resolved,unknown"
+25642687,"Tremor,Balance disorder,Feeling abnormal",serious,Yes,1970-01-01,united kingdom,"unknown,recovered/resolved,unknown"
+25642951,Diarrhoea,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25643008,"Adverse event,Epistaxis,Pruritus,Alopecia,White blood cell count decreased",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25643903,Therapy non-responder,serious,Yes,1970-01-01,eu,unknown
+25643954,"Pancytopenia,Tongue discolouration,Tooth discolouration",serious,Yes,1970-01-01,eu,"unknown,recovering/resolving,recovering/resolving"
+25644154,"Epistaxis,Product prescribing issue",serious,Yes,1970-01-01,united kingdom,"unknown,unknown"
+25647220,"BRASH syndrome,Hyperkalaemia,Bradycardia,Gastrointestinal haemorrhage,Toxicity to various agents,Condition aggravated,Renal failure,Haemoglobin decreased,Acute kidney injury,Melaena,Fatigue,Dyspnoea,Hypotension,Pallor,Blood creatinine increased,Glomerular filtration rate decreased,Blood urea increased",serious,Yes,1970-01-01,eu,"recovered/resolved,unknown,unknown,recovered/resolved,unknown,unknown,unknown,recovered/resolved,recovered/resolved,recovered/resolved,unknown,unknown,unknown,unknown,recovering/resolving,recovering/resolving,recovering/resolving"
+25647682,"Cardiogenic shock,Distributive shock,Altered state of consciousness,Multiple organ dysfunction syndrome,Respiratory failure,Acute kidney injury,Hypoxia,Liver injury,Electrocardiogram QT prolonged,Hepatic function abnormal,Renal impairment,Hypotension,Bradycardia,Asthenia,Intentional overdose,Toxicity to various agents,Drug ineffective,Depressed level of consciousness,Overdose",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown,unknown,recovered/resolved"
+25631192,"Muscle spasticity,Neuropathy peripheral,Fatigue,Sexual dysfunction,Constipation,Brain fog,Tendonitis,Neurogenic bladder,Polyneuropathy,Hypersensitivity,Vertigo,Small fibre neuropathy,Stiff leg syndrome,Muscle atrophy,Taste disorder,Anxiety,Neurogenic bowel,Myoclonus,Muscular weakness,Paralysis,Medication error",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,recovering/resolving,unknown"
+25565564,"Drug interaction,Myalgia,Malaise",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown"
+25611176,"Musculoskeletal stiffness,Nightmare,Peripheral swelling",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved,recovered/resolved"
+25608501,"Raynaud^s phenomenon,Skin necrosis,Pain in extremity,Paraesthesia,Oedema peripheral,Pallor,Cyanosis,Dry skin,Condition aggravated,Carpal tunnel syndrome,Arthralgia,Skin ulcer,Erythema",serious,Yes,1970-01-01,eu,"recovered/resolved,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving"
+25570254,"Macroglossia,Dysphonia,Dyspnoea",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+25570823,Subarachnoid haemorrhage,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+25571526,Gastrointestinal tract mucosal pigmentation,serious,Yes,1970-01-01,australia,unknown
+25571733,"Acute kidney injury,Abdominal pain,Diarrhoea,C-reactive protein increased",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25571836,Hepatotoxicity,serious,Yes,1970-01-01,eu,recovered/resolved
+25575675,Suicidal ideation,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25575856,"Syncope,Bradycardia,Wrong patient received product",serious,Yes,1970-01-01,eu,"unknown,unknown,recovered/resolved"
+25576229,"Rash pruritic,Oropharyngeal discomfort,Oedema peripheral",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+25576857,"Polyneuropathy,Condition aggravated,Glomerular filtration rate decreased,Diarrhoea",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,recovered/resolved,recovered/resolved"
+25581884,Alopecia,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25581942,"Death,Toxic epidermal necrolysis",serious,Yes,1970-01-01,eu,"fatal,unknown"
+25582038,"Bradycardia,Syncope",serious,Yes,1970-01-01,eu,"recovered/resolved,recovering/resolving"
+25582293,Muscle spasms,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25611114,"Syncope,Adverse drug reaction",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving"
+25582496,"Toxic epidermal necrolysis,Stevens-Johnson syndrome,Septic shock,Skin reaction",serious,Yes,1970-01-01,eu,"fatal,fatal,fatal,unknown"
+25585570,"Cardiac failure,Ejection fraction decreased,Condition aggravated",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving,recovering/resolving"
+25588310,"Acute kidney injury,Abdominal pain,Diarrhoea,C-reactive protein increased,Intentional product use issue,Off label use",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25588314,"Bradycardia,Hypotension,Product administration error,Wrong patient received product",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25588869,Syncope,serious,Yes,1970-01-01,eu,recovered/resolved
+25589993,"Hypoxia,Melaena,Nausea,Pyrexia,Diarrhoea",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved with sequelae,recovered/resolved,recovered/resolved"
+25595247,Raynaud^s phenomenon,serious,Yes,1970-01-01,eu,recovering/resolving
+25595339,Ischaemic stroke,serious,Yes,1970-01-01,eu,not recovered/not resolved/ongoing
+25595841,"Atrioventricular block complete,Syncope",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25595958,Hepatotoxicity,serious,Yes,1970-01-01,eu,recovering/resolving
+25595977,Atrioventricular block,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25599214,"Gastric ulcer,Melaena,Haemorrhage,Malaise,Labelled drug-drug interaction medication error",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown,unknown"
+25599366,"Type 2 diabetes mellitus,Weight decreased,Idiopathic interstitial pneumonia,Hepatitis acute",serious,Yes,1970-01-01,eu,"unknown,unknown,recovering/resolving,recovered/resolved"
+25604532,Tubulointerstitial nephritis,serious,Yes,1970-01-01,eu,recovered/resolved
+25584646,Drug ineffective,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25493912,Sinus bradycardia,serious,Yes,1970-01-01,spain,recovered/resolved
+25872501,"Toxic encephalopathy,Accidental overdose",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25872668,Conjunctival irritation,serious,Yes,1970-01-01,eu,recovered/resolved
+26091135,"Acute kidney injury,Hypotension",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+26091142,"Fall,Orthostatic hypotension",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving"
+26091803,"Hyperkalaemia,Off label use",serious,Yes,1970-01-01,eu,"unknown,unknown"
+26091944,"Pancytopenia,Mucosal inflammation,Skin exfoliation,Alopecia,Medication error",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+26095046,"Pneumonia,Pleuritic pain,Bronchitis",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+26095769,"Oral mucosal blistering,Burning sensation,Swelling",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved,recovered/resolved"
+26096759,Embolism,serious,Yes,1970-01-01,eu,recovered/resolved
+26097095,"Neuropathy peripheral,Cellulitis",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+26099986,Therapy non-responder,serious,Yes,1970-01-01,eu,unknown
+26100980,Muscle fatigue,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+26103693,"Fistula,Osteonecrosis of jaw",serious,Yes,1970-01-01,Unknown,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+26105609,Eosinophilia,serious,Yes,1970-01-01,eu,recovering/resolving
+26105664,"Drug interaction,International normalised ratio increased,Anaemia",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+26090986,Ectopic pregnancy,serious,Yes,1970-01-01,Unknown,unknown
+26106064,"International normalised ratio fluctuation,Drug interaction",serious,Yes,1970-01-01,eu,"unknown,unknown"
+26115569,"Swelling face,Swollen tongue",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+26115696,"Gastrointestinal haemorrhage,Anaemia",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving"
+26115793,"Delirium,Hallucination, visual,Abdominal pain upper,Confusional state,Fall,Somnolence",serious,Yes,1970-01-01,canada,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+26116128,"Pneumonia,Aortic thrombosis,Supraventricular tachycardia",serious,Yes,1970-01-01,eu,"unknown,recovering/resolving,unknown"
+26116333,"Cerebrovascular accident,Confusional state,Headache,Seizure",serious,Yes,1970-01-01,Unknown,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+26119618,Shock haemorrhagic,serious,Yes,1970-01-01,eu,recovered/resolved
+26119634,Cardiac failure,serious,Yes,1970-01-01,eu,unknown
+26119660,"Atypical femur fracture,Colitis,Diarrhoea",serious,Yes,1970-01-01,Unknown,"unknown,unknown,unknown"
+26119674,"Rhabdomyolysis,Urinary retention,Poisoning deliberate,Miosis",serious,Yes,1970-01-01,eu,"recovering/resolving,recovered/resolved with sequelae,recovered/resolved,recovered/resolved"
+26120650,Arrhythmia,serious,Yes,1970-01-01,eu,recovering/resolving
+26120681,BRASH syndrome,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+26124757,"Suicide attempt,Intentional overdose,No adverse event",serious,Yes,1970-01-01,Unknown,"unknown,unknown,unknown"
+26125807,Mania,serious,Yes,1970-01-01,eu,recovered/resolved
+26115443,Aggression,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+26128203,"Arthralgia,Medication error",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,unknown"
+26090652,"Bradycardia,Wrong product administered,Product prescribing error",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown"
+26086717,"Abdominal pain,Abdominal wall haematoma,Haemoglobin decreased,Retroperitoneal haemorrhage",serious,Yes,1970-01-01,canada,"recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving"
+26029811,"Pseudocellulitis,Erysipelas,Cardiac failure,Oedema,Pyrexia,Cellulitis,Oedema peripheral,Erythema,Pain,Drug interaction,C-reactive protein increased,Tissue infiltration,Skin fibrosis",serious,Yes,1970-01-01,eu,"recovered/resolved,unknown,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+26030772,Eczema,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+26030778,"Glaucoma,Tachycardia,Hypertension,Fall,Skin laceration,Blood pressure increased,Weight decreased,Skin discolouration,Pain in extremity,Skin fragility,Oedema peripheral,Condition aggravated,Contusion,Erythema,Malaise,Peripheral swelling,Therapy interrupted",serious,Yes,1970-01-01,united kingdom,"unknown,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown,recovering/resolving,unknown,unknown,unknown,unknown,unknown,unknown,unknown,recovering/resolving,recovering/resolving,recovering/resolving,unknown,unknown"
+26031817,"Jaundice,Hepatitis",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovering/resolving"
+26032679,"Hypotension,Loss of consciousness,Circulatory collapse,Medication error",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved,recovered/resolved,unknown"
+26032731,"Atrial fibrillation,Febrile neutropenia,Pancreatic atrophy,Renal failure,Large intestine infection,Tachycardia,Escherichia urinary tract infection,Urinary tract infection bacterial,Weight decreased",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,not recovered/not resolved/ongoing"
+26032735,Hyponatraemia,serious,Yes,1970-01-01,eu,recovering/resolving
+26034227,"Chest pain,Tachycardia,Off label use",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+26034345,Atrioventricular block complete,serious,Yes,1970-01-01,eu,recovered/resolved
+26038706,"Loss of consciousness,Toxicity to various agents,Hallucination,Urinary tract infection,Loss of personal independence in daily activities,Disorientation",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,not recovered/not resolved/ongoing,recovered/resolved"
+26039356,"Cholestasis,Hepatic cytolysis,Accidental overdose,Wrong schedule",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,recovering/resolving,recovered/resolved,recovered/resolved"
+26044504,Thrombocytopenia,serious,Yes,1970-01-01,united kingdom,fatal
+26048949,"Arthralgia,Joint swelling,Myalgia",serious,Yes,1970-01-01,united kingdom,"unknown,recovered/resolved,recovered/resolved"
+26086924,"Gastric ulcer,Upper gastrointestinal haemorrhage,Transfusion",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved"
+26048967,"Cardiac failure,Chronic obstructive pulmonary disease,Atrial fibrillation,Oedema peripheral,Visual acuity reduced",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown,unknown"
+26059255,Pemphigoid,serious,Yes,1970-01-01,eu,recovering/resolving
+26061711,"Pneumocystis jirovecii pneumonia,Secondary immunodeficiency",serious,Yes,1970-01-01,eu,"fatal,fatal"
+26061723,"Anxiety,Depression,Polyuria",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved"
+26068196,"Drug hypersensitivity,Contraindicated product prescribed,Product prescribing issue,Seizure,Epistaxis,Aggression,Headache,Allergic reaction to excipient",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+26068890,Cerebellar syndrome,serious,Yes,1970-01-01,eu,recovered/resolved
+26068904,"Vomiting,Abdominal distension,Arthralgia,Calcium deficiency,Cognitive disorder,Constipation,Decreased appetite,Depressed mood,Dizziness,Dry mouth,Eye pruritus,Fall,Fatigue,Gait disturbance,General physical health deterioration,Head injury,Hypotension,Insomnia,Lacrimation decreased,Loss of personal independence in daily activities,Nausea,Parkinson^s disease,Psychiatric symptom,Vitamin B12 deficiency",serious,Yes,1970-01-01,canada,"unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+26068967,"Blood cholesterol increased,Blood pressure increased,Chordae tendinae rupture,Diarrhoea,Hypotension,Mitral valve incompetence",serious,Yes,1970-01-01,canada,"recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving"
+26069696,Hypokalaemia,serious,Yes,1970-01-01,eu,recovering/resolving
+26073225,"Paranoia,Emotional distress,Delusion,Aggression",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+26073757,"Atrial flutter,Hallucination,Memory impairment,Depression,Anal incontinence,Blood triglycerides increased",serious,Yes,1970-01-01,united kingdom,"unknown,recovering/resolving,recovering/resolving,recovering/resolving,unknown,unknown"
+26073988,Cholestasis,serious,Yes,1970-01-01,eu,recovering/resolving
+26078483,"Abdominal discomfort,Asthenia,Cholecystitis,Dizziness,Dyspnoea,Laryngitis",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+26086713,"Philadelphia chromosome positive,Aspartate aminotransferase increased,Hypertriglyceridaemia,Headache,Abdominal pain upper,Blood creatine phosphokinase increased,Alanine aminotransferase increased,Drug ineffective",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,not recovered/not resolved/ongoing,recovered/resolved,recovered/resolved,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,recovered/resolved"
+26058398,"Renal impairment,Fatigue,Constipation,Cough,Diarrhoea,Dry mouth,Influenza like illness,Nightmare,Hypoaesthesia,Rhinorrhoea,Myalgia,Arthralgia,Sleep disorder,Peripheral swelling,Visual impairment,Asthenia",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+26029134,"Myalgia,Muscular weakness",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+26128233,"Febrile neutropenia,Colitis,Neutrophil count abnormal",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved"
+26129228,"Dizziness,Coordination abnormal,Hypoaesthesia,Asthenia,Palpitations,Medication error",serious,Yes,1970-01-01,Unknown,"not recovered/not resolved/ongoing,recovering/resolving,recovered/resolved,recovering/resolving,not recovered/not resolved/ongoing,unknown"
+26168760,Jaundice cholestatic,serious,Yes,1970-01-01,eu,recovering/resolving
+26172584,"Drug level decreased,False positive investigation result,Therapeutic product effect decreased,Drug interaction,Hypertension",serious,Yes,1970-01-01,china,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+26172911,Nightmare,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+26172919,"Atrial fibrillation,Drug ineffective",serious,Yes,1970-01-01,united kingdom,"unknown,unknown"
+26173526,Erectile dysfunction,serious,Yes,1970-01-01,Unknown,recovered/resolved
+26174489,"Pericardial haemorrhage,Drug interaction",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+26178177,"Confusional state,Hallucination,Somnolence",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,not recovered/not resolved/ongoing"
+26178704,Idiopathic interstitial pneumonia,serious,Yes,1970-01-01,eu,recovering/resolving
+26179438,"Erythema,Palmar erythema",serious,Yes,1970-01-01,eu,"unknown,unknown"
+26179555,"Acute kidney injury,Urinary tract infection,Dysstasia,General physical health deterioration",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown,unknown"
+26179782,Neuralgia,serious,Yes,1970-01-01,eu,recovered/resolved with sequelae
+26180072,"Atrial fibrillation,Pneumothorax,Cardiac disorder,Dyspnoea exertional,Increased upper airway secretion,Dysphonia,Cough,Secretion discharge,Chest discomfort,Obstructive airways disorder,Fractional exhaled nitric oxide increased,Dyspnoea,Nasopharyngitis,Eosinophilia,Exostosis,Coronary artery disease,Plantar fasciitis,Obstructive sleep apnoea syndrome,Bronchospasm,Myoglobin blood increased,Sensation of foreign body,Muscle spasms,Brain natriuretic peptide increased,Wheezing",serious,Yes,1970-01-01,eu,"recovered/resolved,not recovered/not resolved/ongoing,unknown,unknown,unknown,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown,not recovered/not resolved/ongoing,unknown,recovered/resolved,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+26183187,"Hypotension,Medication error",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+26168629,Interstitial lung disease,serious,Yes,1970-01-01,eu,recovered/resolved
+26183191,Muscle spasms,serious,Yes,1970-01-01,eu,recovering/resolving
+26193595,"Acute kidney injury,Clostridium test positive,Colitis,Generalised oedema,Sepsis",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+26196758,"Arrhythmic storm,Rebound effect",serious,Yes,1970-01-01,eu,"fatal,fatal"
+26196949,"Haemorrhage,Anaemia",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+26198785,Cardiac arrest,serious,Yes,1970-01-01,eu,fatal
+26198835,"Blood pressure increased,Drug interaction,Malaise,Toxicity to various agents,Nasopharyngitis,Headache,Hyperhidrosis,Vomiting,Dizziness",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+26198856,"Hyponatraemia,Inappropriate antidiuretic hormone secretion",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+26198861,Renal failure,serious,Yes,1970-01-01,eu,not recovered/not resolved/ongoing
+26199166,Hypokalaemia,serious,Yes,1970-01-01,eu,recovered/resolved
+26199224,"Gastritis,Crohn^s disease,Syncope,Dizziness",serious,Yes,1970-01-01,united kingdom,"unknown,unknown,unknown,unknown"
+26201254,Atypical femur fracture,serious,Yes,1970-01-01,canada,recovered/resolved
+26201786,"Periorbital swelling,Swelling face,Pruritus,Hypoaesthesia oral",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+26202851,Pancytopenia,serious,Yes,1970-01-01,eu,recovered/resolved
+26202882,"Rectal haemorrhage,Medication error",serious,Yes,1970-01-01,united kingdom,"recovering/resolving,unknown"
+26183404,Acute kidney injury,serious,Yes,1970-01-01,eu,recovered/resolved with sequelae
+26129227,Joint swelling,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+26168521,"Retroperitoneal haematoma,Shock haemorrhagic",serious,Yes,1970-01-01,eu,"recovering/resolving,recovered/resolved"
+26166592,"Fall,Orthostatic hypotension,Chest injury,Musculoskeletal chest pain",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving,unknown,unknown"
+26129452,"Hypokalaemia,Hypomagnesaemia,Hypocalcaemia,Muscle spasms",serious,Yes,1970-01-01,united kingdom,"recovering/resolving,recovered/resolved,recovered/resolved,unknown"
+26133873,Priapism,serious,Yes,1970-01-01,united kingdom,unknown
+26134287,"Pruritus,Throat tightness,Urticaria",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+26134289,"Pneumothorax,Depersonalisation/derealisation disorder,Asthma,Depression",serious,Yes,1970-01-01,eu,"unknown,unknown,not recovered/not resolved/ongoing,recovered/resolved"
+26134485,Ischaemic stroke,serious,Yes,1970-01-01,eu,recovered/resolved
+26134590,Hyponatraemia,serious,Yes,1970-01-01,eu,recovering/resolving
+26134776,"Drug-induced liver injury,Accidental overdose",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+26135051,Toxicity to various agents,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+26138560,"Carotid arteriosclerosis,Lipoprotein (a) increased,Arteriosclerosis,Coronary artery disease,Peripheral arterial occlusive disease",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown,unknown"
+26138789,"Intentional self-injury,Drug abuse",serious,Yes,1970-01-01,eu,"unknown,unknown"
+26138825,Fall,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+26139427,"Bradycardia,Condition aggravated",serious,Yes,1970-01-01,united states,"unknown,unknown"
+26143609,"Acute kidney injury,Bradycardia",serious,Yes,1970-01-01,eu,"recovering/resolving,recovered/resolved"
+26168076,Pneumonia,serious,Yes,1970-01-01,eu,fatal
+26144428,"Dyspnoea,Pruritus,Erythema",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+26148598,Liver disorder,serious,Yes,1970-01-01,eu,recovered/resolved
+26148703,"Diabetic ketoacidosis,Type 1 diabetes mellitus,Pancreatic failure",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown"
+26148939,"Idiopathic pulmonary fibrosis,Liver function test abnormal,Diarrhoea,Weight decreased,Photosensitivity reaction",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown,unknown"
+26149269,"Poisoning deliberate,Sopor,Bradycardia,Vomiting,Toxicity to various agents",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving,recovering/resolving,recovered/resolved,recovering/resolving"
+26152300,Hypokalaemia,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+26152417,"Arthralgia,Joint swelling,Myalgia",serious,Yes,1970-01-01,united kingdom,"unknown,recovered/resolved,recovered/resolved"
+26153118,Death,serious,Yes,1970-01-01,united kingdom,fatal
+26153496,"Freezing phenomenon,Movement disorder,Muscle rigidity",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved"
+26154927,Epilepsy,serious,Yes,1970-01-01,eu,recovered/resolved
+26159073,Abnormal weight gain,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+26160330,"Thrombocytopenia,Anaemia,Mucosal inflammation",serious,Yes,1970-01-01,eu,"recovered/resolved,not recovered/not resolved/ongoing,recovered/resolved"
+26160801,Cholestasis,serious,Yes,1970-01-01,eu,recovered/resolved
+26160824,"Skin exfoliation,Pruritus",serious,Yes,1970-01-01,united kingdom,"recovering/resolving,recovering/resolving"
+26144528,"Hallucination, visual,Delirium,Psychomotor hyperactivity",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+25872586,Pancreatitis necrotising,serious,Yes,1970-01-01,eu,recovering/resolving
+26024642,"Thyrotoxic crisis,Hyperthyroidism,Cardiac dysfunction,Drug ineffective",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovering/resolving,unknown"
+26017794,International normalised ratio increased,serious,Yes,1970-01-01,eu,recovering/resolving
+25913053,Dyspnoea,serious,Yes,1970-01-01,eu,unknown
+25916674,Gastrooesophageal reflux disease,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25917511,"Immune-mediated encephalitis,Antiphospholipid syndrome,Immune thrombocytopenia",serious,Yes,1970-01-01,united kingdom,"fatal,unknown,unknown"
+25917764,"Anaemia,Drug interaction",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25918547,Cutaneous vasculitis,serious,Yes,1970-01-01,eu,recovering/resolving
+25918660,Cholestasis,serious,Yes,1970-01-01,eu,recovering/resolving
+25922795,Neuropathy peripheral,serious,Yes,1970-01-01,eu,not recovered/not resolved/ongoing
+25922962,Cholestasis,serious,Yes,1970-01-01,eu,recovering/resolving
+25923080,"Dizziness,Vitamin B12 deficiency,Diabetes mellitus inadequate control,Acute kidney injury",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25923212,"Drug abuse,Presyncope",serious,Yes,1970-01-01,eu,"unknown,unknown"
+25923213,Hyponatraemia,serious,Yes,1970-01-01,eu,recovering/resolving
+25923395,"Acute kidney injury,Hypokalaemia",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving"
+25924279,Renal failure,serious,Yes,1970-01-01,eu,recovering/resolving
+25912915,Plantar fasciitis,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25927859,"Toxic encephalopathy,Generalised tonic-clonic seizure,Myoclonic epilepsy",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+25933055,"Disease progression,Hyponatraemia",serious,Yes,1970-01-01,eu,"fatal,recovered/resolved"
+25933899,Nightmare,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25934171,Subdural haematoma,serious,Yes,1970-01-01,eu,recovered/resolved
+25934202,Suicidal ideation,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25934251,Pancreatitis chronic,serious,Yes,1970-01-01,eu,recovered/resolved
+25934532,Atrioventricular block complete,serious,Yes,1970-01-01,united kingdom,unknown
+25937530,"Liver function test increased,Hepatic enzyme increased,Gamma-glutamyltransferase increased,Aspartate aminotransferase increased,Alanine aminotransferase increased,Blood alkaline phosphatase increased",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,unknown,unknown,unknown,unknown"
+25937620,"Cognitive disorder,Tremor",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25937648,"Cardiac arrest,Electrocardiogram ST segment abnormal,Myositis,Myopathy,Acute myocardial infarction,Rheumatic disorder,Myalgia,Fatigue,Dysphagia,Rhabdomyolysis,Acute coronary syndrome,Psoriatic arthropathy,Asthenia,Depression,Drug intolerance,Blood creatine phosphokinase increased,Hypoaesthesia,Paraesthesia,Arthralgia,Pustular psoriasis,Stenosis,Arterial occlusive disease,Chest pain,Angioplasty,Dyspnoea exertional,Skin lesion,Claustrophobia,Pruritus,Pain,Psoriasis,Back pain,Hyperuricaemia",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown,unknown,unknown,not recovered/not resolved/ongoing,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+25937867,"General physical health deterioration,Dyspnoea,Swelling,Drug ineffective,Treatment failure,Laboratory test abnormal,Clostridium difficile infection,Pain,Inflammatory marker increased,Oedema,Condition aggravated,Serratia infection,Clostridium difficile colitis,Anaemia,Hypervolaemia,Nephrotic syndrome,Oedema peripheral,Pleural effusion,Respiratory failure",serious,Yes,1970-01-01,eu,"unknown,recovering/resolving,recovering/resolving,recovered/resolved,unknown,unknown,recovered/resolved,unknown,recovering/resolving,unknown,unknown,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving"
+25942521,"International normalised ratio increased,Toxicity to various agents",serious,Yes,1970-01-01,eu,"unknown,unknown"
+25943997,"Brain fog,Morose",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25944056,Swollen tongue,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+25929827,"Haematemesis,Haematochezia,Medication error",serious,Yes,1970-01-01,united kingdom,"recovering/resolving,recovering/resolving,unknown"
+25946799,"Rhabdomyolysis,Hypokalaemia,Fall,Device programming error",serious,Yes,1970-01-01,united states,"recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving"
+25905855,Cerebellar haemorrhage,serious,Yes,1970-01-01,eu,fatal
+25905431,"Toxicity to various agents,Bradycardia,Atrioventricular block second degree",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+25875603,"Thrombosis mesenteric vessel,Product communication issue,Product administration error",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+25877069,"Hypotension,Ulcer haemorrhage",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving"
+25880211,"Behaviour disorder,Irritability,Anger,Impatience,Tearfulness,Apathy,Social avoidant behaviour",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25880636,Migraine with aura,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25883655,"Foetal growth restriction,Premature baby,Maternal exposure during pregnancy",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved"
+25883849,Diarrhoea haemorrhagic,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25883946,"Hepatitis cholestatic,Hyperbilirubinaemia",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25884142,"Presyncope,Hypotension,Bradycardia",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown"
+25884306,Haematuria,serious,Yes,1970-01-01,united kingdom,unknown
+25884439,"Atrial fibrillation,Vomiting,Oral candidiasis,Constipation,Alopecia,White blood cell count decreased",serious,Yes,1970-01-01,eu,"recovered/resolved,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,recovered/resolved,recovered/resolved,recovered/resolved"
+25884461,Euglycaemic diabetic ketoacidosis,serious,Yes,1970-01-01,eu,recovered/resolved
+25888115,Aggression,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25888753,Pancytopenia,serious,Yes,1970-01-01,eu,recovered/resolved
+25905773,"Acute kidney injury,Hypovolaemic shock",serious,Yes,1970-01-01,eu,"fatal,fatal"
+25888756,"Rhabdomyolysis,Lung disorder",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25889823,Treatment failure,serious,Yes,1970-01-01,eu,unknown
+25889979,"Arrhythmia,Chest pain,Malaise,Palpitations,Asthenia,Electrocardiogram QT prolonged,Long QT syndrome,Syncope,Presyncope",serious,Yes,1970-01-01,eu,"recovering/resolving,unknown,unknown,unknown,unknown,recovering/resolving,recovering/resolving,unknown,unknown"
+25890142,"Renal haemorrhage,Rectal haemorrhage,Epistaxis,Medication error",serious,Yes,1970-01-01,united kingdom,"recovering/resolving,recovering/resolving,recovering/resolving,unknown"
+25893210,Atrioventricular block,serious,Yes,1970-01-01,eu,unknown
+25893794,"Nausea,Atrial fibrillation,Pain,Medication error",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,recovering/resolving,not recovered/not resolved/ongoing,unknown"
+25895271,Pneumonitis,serious,Yes,1970-01-01,eu,recovered/resolved
+25895575,"Electrocardiogram QT prolonged,Hypomagnesaemia,Hypocalcaemia,Hypoparathyroidism,Vomiting,Vertigo",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25899124,Therapeutic product effect incomplete,serious,Yes,1970-01-01,eu,unknown
+25899198,"Hallucination,Dopamine supersensitivity psychosis,Intestinal obstruction,Infusion site infection,Cognitive disorder,Paradoxical drug reaction,Neurogenic bowel,Aggression,Disorientation,On and off phenomenon,Parkinsonism,Anxiety,Restlessness,Tremor,Executive dysfunction,Mental disorder,Constipation",serious,Yes,1970-01-01,eu,"recovered/resolved,unknown,unknown,unknown,unknown,unknown,unknown,recovered/resolved,unknown,unknown,recovered/resolved,recovered/resolved,unknown,recovered/resolved,unknown,unknown,unknown"
+25899203,"Rhabdomyolysis,Hepatic cytolysis,Drug interaction",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving,recovered/resolved"
+25900475,"Mood altered,Depressed mood",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25903938,"Blood glucose decreased,Dizziness,Dyspepsia,Abdominal pain",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,unknown,unknown,unknown"
+25904938,Febrile bone marrow aplasia,serious,Yes,1970-01-01,eu,fatal
+25889670,"Medication error,Toxicity to various agents",serious,Yes,1970-01-01,united kingdom,"unknown,recovering/resolving"
+26019451,"Maternal exposure during pregnancy,Abortion spontaneous",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25952436,Pancreatitis acute,serious,Yes,1970-01-01,eu,recovered/resolved
+25955018,"Aortic dilatation,Bronchitis,Cardiac septal hypertrophy,Dilatation atrial,Mitral valve incompetence,Hyperhidrosis",serious,Yes,1970-01-01,canada,"unknown,unknown,unknown,unknown,unknown,unknown"
+25985644,"Anaphylactic reaction,Cataract,Colitis ulcerative,Intervertebral disc protrusion,Multiple allergies,Drug ineffective,Off label use",serious,Yes,1970-01-01,canada,"recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving"
+25985696,Tachycardia,serious,Yes,1970-01-01,united kingdom,unknown
+25986361,"Kidney infection,Lactic acidosis",serious,Yes,1970-01-01,united kingdom,"unknown,unknown"
+25986750,Off label use,serious,Yes,1970-01-01,UA,unknown
+25988676,"Dermatitis acneiform,Neutropenia",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25988690,Fournier^s gangrene,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25994857,"Activated partial thromboplastin time prolonged,Drug interaction,Treatment delayed",serious,Yes,1970-01-01,canada,"unknown,unknown,unknown"
+25994875,"Abdominal discomfort,Alcohol poisoning,Adverse drug reaction,Arthritis,Bronchiectasis,Burns second degree,Catarrh,Cardiac murmur,COVID-19,Cerebrovascular accident,Colitis ulcerative,Condition aggravated,Confusional state,Deep vein thrombosis,Depression,Dysgeusia,Eczema,Fatigue,Frequent bowel movements,Gingival pain,Haematochezia,Headache,Hypopnoea,Impaired quality of life,Impaired work ability,Loss of personal independence in daily activities,Migraine,Nightmare,Pain,Pain in extremity,Parosmia,Palpitations,Product use in unapproved indication,Pulmonary embolism,Pyrexia,Rash,Rectal haemorrhage,Rhinitis,Somnolence,Steroid dependence,Stress,Swollen tongue,Systemic lupus erythematosus,Tinnitus,Tubulointerstitial nephritis,Vertigo,Weight decreased,Accidental overdose,Drug ineffective,Off label use,Inappropriate schedule of product administration,Intentional product use issue,Medication error",serious,Yes,1970-01-01,canada,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25995167,"Blood potassium increased,Blood electrolytes increased,Cardiovascular function test abnormal,Cerebrovascular accident,Drug effect less than expected,Fatigue",serious,Yes,1970-01-01,canada,"unknown,unknown,unknown,unknown,unknown,unknown"
+25995338,Muscle rupture,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25995402,"Blood pressure diastolic decreased,Blood pressure fluctuation,Blood pressure systolic decreased,Constipation,Dizziness,Dyspepsia,Dyspnoea,Feeling abnormal,Food refusal,Haemorrhage,Heart rate decreased,Hypotension,Illness,Joint swelling,Limb injury,Malaise,Nausea,Oxygen saturation abnormal,Peripheral swelling,Pollakiuria,Productive cough,Vomiting,Weight decreased",serious,Yes,1970-01-01,canada,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25997993,Chronic kidney disease,serious,Yes,1970-01-01,eu,recovered/resolved with sequelae
+25998241,"Angiodysplasia,Gastrointestinal haemorrhage",serious,Yes,1970-01-01,canada,"fatal,fatal"
+25982363,Subacute cutaneous lupus erythematosus,serious,Yes,1970-01-01,eu,not recovered/not resolved/ongoing
+25998516,"Upper gastrointestinal haemorrhage,Gastric haemorrhage",serious,Yes,1970-01-01,canada,"fatal,unknown"
+25999164,Hypothyroidism,serious,Yes,1970-01-01,eu,recovering/resolving
+25999218,"Anxiety,Arthritis,Circadian rhythm sleep disorder,Drug hypersensitivity,Dry throat,Fatigue,Flushing,Headache,Feeling cold,Joint swelling,Pruritus,Somnolence,Symptom recurrence,Urticaria,Product use issue,Inappropriate schedule of product administration,Off label use,Therapeutic response delayed,Wrong technique in product usage process",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25999687,"Hypokalaemia,Acute kidney injury,Clostridium difficile colitis",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved"
+25999849,"Clostridium difficile colitis,Sepsis",serious,Yes,1970-01-01,canada,"recovering/resolving,recovering/resolving"
+25999864,"Clostridium difficile colitis,Sepsis",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved"
+26002837,"Clostridium difficile infection,Clostridium test positive",serious,Yes,1970-01-01,canada,"unknown,unknown"
+26003429,"Medication error,Pain",serious,Yes,1970-01-01,united kingdom,"unknown,recovering/resolving"
+26003435,Pneumonia aspiration,serious,Yes,1970-01-01,eu,recovering/resolving
+26006197,"Vomiting,Abdominal pain,Adverse event,Alanine aminotransferase increased,Alopecia,Arthralgia,Arthritis,Arthropathy,Aspartate aminotransferase increased,Basal cell carcinoma,Blood parathyroid hormone decreased,Breath sounds abnormal,C-reactive protein increased,Condition aggravated,Deafness,Drug eruption,Drug hypersensitivity,Erythema,Fatigue,Granuloma skin,Headache,Hepatic enzyme increased,Hepatitis,Hypercalcaemia,Hypersensitivity,Hypertension,Inflammation,Infusion related reaction,Insomnia,Joint swelling,Musculoskeletal stiffness,Nausea,Pain,Panniculitis,Peripheral swelling,Pneumonia,Pruritus,Pulmonary fibrosis,Rash,Rash pruritic,Red blood cell sedimentation rate increased,Rheumatoid arthritis,Rheumatoid nodule,Skin necrosis,Skin ulcer,Ulcer,Synovitis,Loss of personal independence in daily activities,Drug intolerance,Drug tolerance decreased,Therapeutic product effect decreased,Product use issue,Prescribed underdose,Therapeutic product effect incomplete,Therapeutic response decreased,Treatment failure,Product use in unapproved indication,Contraindicated product administered,Drug ineffective,Off label use",serious,Yes,1970-01-01,canada,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+26006245,"Malaise,Loss of consciousness,Hypotension,Somnolence,Bradycardia,Hyperkalaemia,Accidental poisoning,Wrong patient",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+26013967,Pancreatitis acute,serious,Yes,1970-01-01,eu,recovering/resolving
+26013968,"Arrhythmia,Bradycardia",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving"
+26016360,"Blood pressure inadequately controlled,Headache,Concomitant disease aggravated,Migraine,Product substitution issue",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25999126,"Eczema,Haemorrhage,Nephrolithiasis,Psoriasis,Weight increased,Off label use",serious,Yes,1970-01-01,canada,"unknown,unknown,unknown,unknown,unknown,unknown"
+25954580,"Nightmare,Condition aggravated",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25982005,"Pneumonia,Bronchopulmonary aspergillosis,Interstitial lung disease",serious,Yes,1970-01-01,eu,"recovering/resolving,recovering/resolving,not recovered/not resolved/ongoing"
+25979408,"Loss of consciousness,Malaise,Hyperhidrosis,Urge incontinence",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25955228,Abdominal discomfort,serious,Yes,1970-01-01,united kingdom,unknown
+25955235,"Dizziness,Haematochezia",serious,Yes,1970-01-01,canada,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25955465,Swollen tongue,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25955466,"Bone metabolism disorder,Myocardial injury,Blood creatinine decreased,Blood phosphorus decreased,Blood lactate dehydrogenase increased,Accidental exposure to product by child,Accidental overdose,Cardiotoxicity,Overdose,Accidental exposure to product",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown,unknown,unknown"
+25955530,Haematuria,serious,Yes,1970-01-01,eu,unknown
+25955552,"Aphasia,Muscular weakness,Balance disorder",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved,recovered/resolved"
+25956016,"Thrombocytopenia,Sepsis,Pyrexia",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,unknown,unknown"
+25956595,Wheezing,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+25960740,"Trisomy 21,Foetal growth restriction,Premature baby,Maternal exposure during pregnancy",serious,Yes,1970-01-01,eu,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,recovered/resolved"
+25960741,Acute respiratory distress syndrome,serious,Yes,1970-01-01,eu,recovered/resolved
+25966305,"Asthma,Infective exacerbation of asthma,Dyspnoea exertional,Infection",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,unknown,unknown"
+25966344,"Device related thrombosis,Dyspepsia,Rash",serious,Yes,1970-01-01,eu,"unknown,recovered/resolved,recovered/resolved"
+25967352,"Asthenia,Blood pressure increased,Dysarthria,Neoplasm malignant,Head and neck cancer metastatic,Tooth extraction,Feeding disorder,Heart rate increased,Hypersomnia,Respiratory rate increased,Expired product administered",serious,Yes,1970-01-01,canada,"fatal,fatal,fatal,fatal,fatal,fatal,fatal,fatal,fatal,fatal,fatal"
+25979414,"Death,Acute myocardial infarction,Breast cancer,Malignant neoplasm progression,Cardiogenic shock,Atrioventricular block complete",serious,Yes,1970-01-01,eu,"fatal,recovered/resolved,unknown,unknown,unknown,unknown"
+25967612,"Frequent bowel movements,Abdominal tenderness,Dizziness,Crohn^s disease",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25968069,"Balance disorder,Fatigue,Decreased appetite,Aphonia,Dyspnoea,Thirst,Ketoacidosis",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25968179,Colitis microscopic,serious,Yes,1970-01-01,eu,recovered/resolved
+25968362,"Subdural haematoma,Fall",serious,Yes,1970-01-01,eu,"fatal,fatal"
+25968486,"Acute kidney injury,Drug interaction",serious,Yes,1970-01-01,eu,"fatal,fatal"
+25968545,"Eosinophil count increased,Immunoglobulins increased,Petechiae,Rash maculo-papular",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25969138,Malaise,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+25972607,"Respiratory failure,Interstitial lung disease",serious,Yes,1970-01-01,eu,"fatal,not recovered/not resolved/ongoing"
+25973353,"Renal tubular necrosis,Acute kidney injury",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25973398,"Anaphylactic shock,Shock",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25974465,"Dyspnoea,Tubulointerstitial nephritis,Toxicity to various agents,Nephritis,Metabolic acidosis,Hypoglycaemia,Lethargy,Hyperlactacidaemia,Acute kidney injury,Clostridium difficile colitis,Disorientation,Blood creatinine increased,Enterococcal sepsis,Mitochondrial toxicity,Escherichia urinary tract infection",serious,Yes,1970-01-01,eu,"unknown,recovered/resolved,recovered/resolved,unknown,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown,unknown,recovered/resolved,unknown,unknown,unknown"
+25978327,"Renal failure,Hypotension",serious,Yes,1970-01-01,eu,"fatal,recovered/resolved"
+25978488,"Erythema,Dyspnoea,Dysphagia,Pruritus",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25979265,"Myocardial injury,Heart rate decreased,Bone metabolism disorder,Accidental overdose",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25968033,Syncope,serious,Yes,1970-01-01,eu,recovered/resolved
+25493751,Eye injury,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25490087,"Pain in extremity,Peripheral coldness",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25487953,"Rash papular,Dyspnoea",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+24997826,"Drug abuse,Intentional self-injury,Suicide attempt,Abdominal pain upper",serious,Yes,1970-01-01,italy,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+24997999,"Hypokalaemia,Orthostatic hypotension,Potentiating drug interaction",serious,Yes,1970-01-01,france,"recovering/resolving,recovered/resolved,recovered/resolved"
+24998163,"Syncope,Electrocardiogram QT prolonged,Sinus bradycardia",serious,Yes,1970-01-01,italy,"unknown,unknown,unknown"
+25006602,"Hypertensive emergency,Renal sympathetic nerve ablation,Chronic kidney disease,Heart failure with preserved ejection fraction,Atrial fibrillation,Hypertension,Headache,Sigmoid-shaped ventricular septum,Cardiac hypertrophy,Aortic dilatation,Blood creatinine increased,Left ventricular hypertrophy,QRS axis abnormal,Diastolic dysfunction,Multiple-drug resistance,Drug resistance,Drug ineffective",serious,Yes,1970-01-01,portugal,"not recovered/not resolved/ongoing,unknown,unknown,unknown,unknown,recovering/resolving,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,recovering/resolving,unknown,unknown"
+25007035,"Drug abuse,Intentional self-injury,Vomiting,Aggression,Agitation",serious,Yes,1970-01-01,italy,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25007823,"Anti factor V antibody,Shock haemorrhagic,Intra-abdominal haemorrhage,Hypoxia,Hepatic failure,Cell death,Benign recurrent intrahepatic cholestasis,Hypoglycaemia,Coagulopathy,Device related infection; Cerebral haematoma,Shock haemorrhagic,Anti factor V antibody,Intra-abdominal haemorrhage,Hypoxia,Hepatic failure,Cell death,Benign recurrent intrahepatic cholestasis,Hypoglycaemia,Coagulopathy,Device related infection",serious,Yes,1970-01-01,france,"not recovered/not resolved/ongoing,recovering/resolving,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown; fatal,recovering/resolving,not recovered/not resolved/ongoing,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+25007836,Acquired haemophilia,serious,Yes,1970-01-01,france,recovering/resolving
+25008577,Cerebral haemorrhage,serious,Yes,1970-01-01,italy,not recovered/not resolved/ongoing
+25008610,"Hypertension,Hypertensive emergency,Renal sympathetic nerve ablation",serious,Yes,1970-01-01,portugal,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown"
+25008670,Febrile neutropenia,serious,Yes,1970-01-01,spain,recovered/resolved
+25008814,"Electrocardiogram QT prolonged,Dilated cardiomyopathy,Condition aggravated,Hypocalcaemia,Trousseau^s sign",serious,Yes,1970-01-01,italy,"recovered/resolved,recovering/resolving,recovering/resolving,recovered/resolved,recovered/resolved"
+25008822,Acute kidney injury,serious,Yes,1970-01-01,france,recovering/resolving
+25008902,"Hypokalaemia,Drug ineffective,Blood albumin decreased",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,unknown,unknown"
+24997724,"Intestinal haemorrhage,Anaemia",serious,Yes,1970-01-01,italy,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25012228,"Vertigo,Headache,Nausea",serious,Yes,1970-01-01,united kingdom,"recovering/resolving,recovered/resolved,recovered/resolved"
+25013092,"Ventricular tachycardia,Blood magnesium decreased,Blood potassium decreased",serious,Yes,1970-01-01,united kingdom,"unknown,unknown,unknown"
+25013240,Cholestasis,serious,Yes,1970-01-01,france,recovering/resolving
+25013867,Generalised tonic-clonic seizure,serious,Yes,1970-01-01,germany,recovering/resolving
+25013886,"Subdural haematoma,Subarachnoid haemorrhage,Muscular weakness",serious,Yes,1970-01-01,italy,"recovering/resolving,unknown,unknown"
+25014028,Drug interaction,serious,Yes,1970-01-01,united kingdom,unknown
+25015944,"Blister,Joint swelling,Swelling face",serious,Yes,1970-01-01,united kingdom,"recovering/resolving,recovering/resolving,recovering/resolving"
+25016073,Hypokalaemia,serious,Yes,1970-01-01,france,recovered/resolved
+25017552,"Toxic encephalopathy,Hyperammonaemia,White matter lesion,Facial paralysis,Dysarthria,Confusional state,Amnesia,Disorientation,Electroencephalogram abnormal,Electrocardiogram T wave peaked,Electrocardiogram abnormal,Encephalopathy,Cognitive disorder,Memory impairment,Ammonia increased,Neurological symptom,Altered state of consciousness",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25017714,"Hypertension,Pruritus,Back pain,Eye irritation,Lymphadenopathy,Scratch,Lymphadenitis,Head injury,Eye pruritus,Abdominal pain upper,Chest pain,Wrong technique in product usage process",serious,Yes,1970-01-01,germany,"unknown,not recovered/not resolved/ongoing,recovered/resolved,unknown,unknown,unknown,unknown,unknown,unknown,recovered/resolved,recovered/resolved,unknown"
+25017911,Treatment failure,serious,Yes,1970-01-01,united kingdom,unknown
+25023087,Traumatic intracranial haemorrhage,serious,Yes,1970-01-01,italy,recovering/resolving
+25023514,"Loss of consciousness,Orthostatic hypotension",serious,Yes,1970-01-01,italy,"recovering/resolving,recovering/resolving"
+25023607,"Cardiogenic shock,Wrong patient",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+25012604,"Hypoglycaemia neonatal,Foetal growth restriction,Foetal heart rate disorder,Maternal exposure during pregnancy,Caesarean section,Term birth,Low birth weight baby,Normal newborn",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown,recovered/resolved"
+25023658,Troponin increased,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+24993273,"Tendon rupture,Labelled drug-drug interaction issue",serious,Yes,1970-01-01,france,"recovering/resolving,recovered/resolved"
+24989546,Hypercalcaemia,serious,Yes,1970-01-01,france,recovering/resolving
+24964501,Bicytopenia,serious,Yes,1970-01-01,france,recovered/resolved
+24964514,"Angioedema,Drug interaction",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+24964515,"Acute kidney injury,Cholestasis",serious,Yes,1970-01-01,france,"recovering/resolving,recovering/resolving"
+24964530,Femoral neck fracture,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+24964537,"Palpitations,Dizziness,Abnormal dreams",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+24964648,"Face oedema,Skin oedema,Epistaxis,Cough",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown,unknown"
+24965125,"Fall,Hypotension",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+24965157,"Acute kidney injury,Off label use",serious,Yes,1970-01-01,france,"recovering/resolving,unknown"
+24968368,Myalgia,serious,Yes,1970-01-01,france,recovered/resolved
+24968502,Eosinophilia,serious,Yes,1970-01-01,france,recovering/resolving
+24969537,"Atrioventricular block complete,Bradycardia,Bradyarrhythmia,Left ventricular end-diastolic pressure increased,Diastolic dysfunction,Atrioventricular block second degree,Supraventricular extrasystoles,Atrioventricular block,Asthenia,Dizziness; Atrioventricular block complete,Atrioventricular block second degree,Supraventricular extrasystoles,Bradycardia,Bradyarrhythmia,Left ventricular end-diastolic pressure increased,Diastolic dysfunction,Atrioventricular block,Asthenia,Dizziness,Oedema peripheral",serious,Yes,1970-01-01,poland; eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved; recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+24969561,"Myalgia,Chest pain,Bradycardia,Heart rate abnormal,Chest discomfort,Diarrhoea",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown,unknown,recovering/resolving"
+24969964,"Thrombocytopenia,Febrile neutropenia",serious,Yes,1970-01-01,poland,"recovered/resolved,recovered/resolved"
+24990334,"Otitis media acute,Colitis,Diarrhoea",serious,Yes,1970-01-01,eu,"unknown,recovered/resolved,recovered/resolved"
+24973030,Fall,serious,Yes,1970-01-01,france,recovering/resolving
+24974307,"Cardiac arrest,Medication error",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,unknown"
+24979403,"Cancer pain,Immune-mediated hepatitis; Immune-mediated hepatitis,Cancer pain,C-reactive protein increased,Infection",serious,Yes,1970-01-01,germany; eu,"recovered/resolved,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing,recovered/resolved,recovering/resolving,recovered/resolved"
+24983830,"Depressed level of consciousness,Tremor,Antipsychotic drug level above therapeutic,Potentiating drug interaction",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+24984238,"Lactic acidosis,Drug level above therapeutic",serious,Yes,1970-01-01,france,"fatal,fatal"
+24984747,"Lactic acidosis,Drug level above therapeutic",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+24988517,"Pulmonary embolism,Treatment failure",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,unknown"
+24988692,Liver injury,serious,Yes,1970-01-01,IE,recovered/resolved
+24989004,"Rash,Face oedema",serious,Yes,1970-01-01,france,"recovering/resolving,recovering/resolving"
+24989105,"Abdominal distension,Intrusive thoughts,Urinary retention,Back pain,Gastrointestinal pain,Hyperhidrosis,Tremor,Insomnia,Panic attack",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+24989291,"Eosinophilia,Rash",serious,Yes,1970-01-01,france,"not recovered/not resolved/ongoing,recovering/resolving"
+24989348,Cerebrovascular accident,serious,Yes,1970-01-01,italy,unknown
+24989439,Colitis microscopic,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+24989454,Acute kidney injury,serious,Yes,1970-01-01,france,recovered/resolved
+24973067,Hypotension,serious,Yes,1970-01-01,france,recovered/resolved
+24964204,"Hypokalaemia,Tonic clonic movements,Hypomagnesaemia,Hypocalcaemia,Hypophosphataemia",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovering/resolving,recovering/resolving"
+25026227,"Death,Respiratory depression,Polyneuropathy",serious,Yes,1970-01-01,germany,"fatal,unknown,unknown"
+25036112,Drug ineffective,serious,Yes,1970-01-01,united kingdom,unknown
+25080935,"Fall,Haematoma",serious,Yes,1970-01-01,france,"fatal,fatal"
+25081317,"Cutaneous vasculitis,Anuria,Acute pulmonary oedema,Dyspnoea,Hyperkalaemia,Renal failure",serious,Yes,1970-01-01,spain,"unknown,unknown,unknown,unknown,unknown,unknown"
+25087457,"Drug ineffective,Bradycardia",serious,Yes,1970-01-01,portugal,"unknown,unknown"
+25088417,"Lactic acidosis,Drug level increased",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+25088953,"Leukopenia,Renal abscess",serious,Yes,1970-01-01,france,"recovered/resolved,unknown"
+25093452,"Vomiting,Tremor,Overdose",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved"
+25093622,"Erectile dysfunction,Sexual dysfunction",serious,Yes,1970-01-01,france,"recovered/resolved,unknown"
+25097898,"Cardiac disorder,Labelled drug-drug interaction issue,Drug interaction",serious,Yes,1970-01-01,france,"unknown,unknown,unknown"
+25098189,"Acute kidney injury,Confusional state,Dysstasia,Vomiting,Metabolic acidosis",serious,Yes,1970-01-01,italy,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25099895,"Foetal heart rate disorder,Neonatal respiratory depression,Foetal growth restriction,Maternal exposure during pregnancy,Neonatal gastrointestinal disorder,Premature baby,Neonatal hyperglycaemia,Hospitalisation,Transfusion",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25100240,"Foetal growth restriction,Neonatal respiratory depression,Maternal exposure during pregnancy,Premature baby,Neonatal gastrointestinal disorder,Hospitalisation",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25103643,"Electrocardiogram QT prolonged,Sinus bradycardia",serious,Yes,1970-01-01,germany,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25103650,"Delirium,Aggression",serious,Yes,1970-01-01,germany,"recovered/resolved,recovered/resolved"
+25080914,"Atrioventricular block complete,Hyperkalaemia",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+25103779,"Thrombotic microangiopathy,Bronchial obstruction,Herpes virus infection,Neoplasm progression",serious,Yes,1970-01-01,france,"unknown,unknown,unknown,unknown"
+25108310,Extremity necrosis,serious,Yes,1970-01-01,france,unknown
+25108470,Acute kidney injury,serious,Yes,1970-01-01,france,recovering/resolving
+25108665,"Chest pain,Dyspnoea,Hypotension,Bundle branch block right",serious,Yes,1970-01-01,germany; eu,"unknown,unknown,unknown,unknown"
+25117025,Ototoxicity,serious,Yes,1970-01-01,united kingdom,unknown
+25117268,Pulmonary alveolar haemorrhage,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+25117300,Acute kidney injury,serious,Yes,1970-01-01,italy,recovering/resolving
+25121537,Sinus node dysfunction,serious,Yes,1970-01-01,france,recovering/resolving
+25122724,"Dyspnoea,Cough,Wheezing",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25123019,"Microcephaly,Maternal exposure during pregnancy,Foetal growth restriction,Foetal heart rate disorder,Term birth,Low birth weight baby,Transposition of the great vessels",serious,Yes,1970-01-01,france,"unknown,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25123074,"Loss of consciousness,Abdominal pain upper",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25123104,Pemphigoid,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+25123726,"Acute kidney injury,Atrial fibrillation,Cardiac failure,Respiratory failure,Haemorrhoidal haemorrhage,Hyperglycaemia,Rectal haemorrhage,Neuropathy peripheral,Neutropenia,Dry skin,Skin exfoliation,Erythema,Decreased appetite,Weight decreased",serious,Yes,1970-01-01,portugal,"unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+25128211,Melaena,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25104878,"Swollen tongue,Pruritus",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25028609,Asthenia,serious,Yes,1970-01-01,poland,fatal
+25080666,"Hemiparesis,Paraesthesia",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25077217,"Loss of consciousness,Syncope",serious,Yes,1970-01-01,italy,"recovering/resolving,recovering/resolving"
+25039361,Anal haemorrhage,serious,Yes,1970-01-01,poland,recovering/resolving
+25039953,Rhabdomyolysis,serious,Yes,1970-01-01,france,recovering/resolving
+25039963,Pemphigus,serious,Yes,1970-01-01,france,recovering/resolving
+25040847,"Encephalopathy,Anticholinergic syndrome",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+25040902,"Asthmatic crisis,Asthma,Condition aggravated; Asthmatic crisis,Asthma,Condition aggravated,Blood pressure inadequately controlled",serious,Yes,1970-01-01,spain; eu,"recovered/resolved,recovered/resolved,recovered/resolved; recovered/resolved,recovered/resolved,recovered/resolved,unknown"
+25041239,"Loss of libido,Erectile dysfunction,Ejaculation delayed",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,unknown,unknown"
+25043816,Acute kidney injury,serious,Yes,1970-01-01,spain,recovered/resolved
+25044279,"Pancreatitis acute,Blood potassium increased,Blood creatinine increased",serious,Yes,1970-01-01,france,"recovered/resolved,unknown,unknown"
+25044335,Renal failure,serious,Yes,1970-01-01,france,recovering/resolving
+25048586,"Blood pressure systolic increased,Nausea,Vision blurred,Headache,Malaise,Product dispensing error; Blood pressure systolic increased,Nausea,Vision blurred,Headache,Malaise,Blood pressure abnormal,Hypertension,Blood pressure increased,Product storage error,Product blister packaging issue,Product dispensing error,Product packaging issue",serious,Yes,1970-01-01,united kingdom,"unknown,unknown,unknown,unknown,unknown,unknown; unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+25049865,"Acute kidney injury,Clostridium difficile colitis",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+25055048,"Renal impairment,Weight decreased,Feeding disorder,Decreased appetite,Diarrhoea,Vomiting",serious,Yes,1970-01-01,italy,"unknown,unknown,unknown,recovering/resolving,recovering/resolving,recovered/resolved"
+25055082,"Swollen tongue,Pharyngeal swelling",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25078744,"Acute kidney injury,Fall",serious,Yes,1970-01-01,france,"recovering/resolving,recovering/resolving"
+25055088,Dry eye,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25055194,"Cellulitis,Catheter site warmth,Catheter site pain,Catheter site swelling,Rectal haemorrhage,Haemoglobin abnormal,C-reactive protein increased,Red blood cell sedimentation rate increased; Catheter site warmth,Catheter site swelling,Rectal haemorrhage,Catheter site pain,Cellulitis,C-reactive protein increased,Red blood cell sedimentation rate increased,Diarrhoea,Intestinal obstruction,Haemoglobin abnormal,Hypotension",serious,Yes,1970-01-01,IE,"recovering/resolving,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,recovering/resolving,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,recovering/resolving,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,recovering/resolving,unknown"
+25055215,Drug interaction,serious,Yes,1970-01-01,united kingdom,unknown
+25055227,"Photosensitivity reaction,Miliaria",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25062832,"Ageusia,Dry mouth,Decreased appetite",serious,Yes,1970-01-01,united kingdom,"unknown,unknown,unknown"
+25063322,Drug interaction,serious,Yes,1970-01-01,united kingdom,unknown
+25063910,"Rhabdomyolysis,Drug interaction,Cardiac failure congestive,Renal impairment,Acute kidney injury,Hypokalaemia,Myopathy toxic",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,unknown,unknown,recovering/resolving,recovered/resolved,recovering/resolving"
+25063935,"Dyspnoea,Pulmonary oedema,Hypoacusis,Tendon rupture,Inappropriate schedule of product administration",serious,Yes,1970-01-01,germany,"unknown,recovered/resolved,not recovered/not resolved/ongoing,unknown,not recovered/not resolved/ongoing"
+25066459,"Immune-mediated lung disease,Off label use",serious,Yes,1970-01-01,germany; eu,"recovering/resolving,unknown"
+25066645,Duodenal ulcer haemorrhage,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+25067040,Hyponatraemia,serious,Yes,1970-01-01,united kingdom,unknown
+25067414,"Syncope,Bladder disorder,Exostosis,General physical health deterioration; Syncope,Urinary retention,Nausea,Vomiting,Headache,Dizziness,Dehydration,Bladder disorder,Exostosis,General physical health deterioration,Off label use",serious,Yes,1970-01-01,germany,"recovered/resolved,unknown,unknown,unknown; recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown,unknown,unknown,unknown"
+25067529,Cardiac failure acute,serious,Yes,1970-01-01,germany,unknown
+25067889,"Neuropathy peripheral,Hyponatraemia,Underdose",serious,Yes,1970-01-01,poland,"not recovered/not resolved/ongoing,unknown,unknown"
+25055162,Drug interaction,serious,Yes,1970-01-01,united kingdom,unknown
+25128264,Treatment failure,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+24963798,"Condition aggravated,Drug intolerance",serious,Yes,1970-01-01,poland,"unknown,unknown"
+24963584,Subdural haematoma,serious,Yes,1970-01-01,france,recovered/resolved
+24806832,Cardio-respiratory arrest,serious,Yes,1970-01-01,portugal,recovered/resolved
+24807274,BRASH syndrome,serious,Yes,1970-01-01,portugal,recovered/resolved
+24809124,"Cough,Chest discomfort,Dyspnoea",serious,Yes,1970-01-01,italy,"recovered/resolved,recovered/resolved,recovered/resolved"
+24812900,Dilated cardiomyopathy,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+24812977,"Suicide attempt,Intentional overdose",serious,Yes,1970-01-01,germany,"unknown,unknown"
+24813208,Urostomy complication,serious,Yes,1970-01-01,germany,recovered/resolved
+24813219,Pancytopenia,serious,Yes,1970-01-01,france,fatal
+24813415,"Cutaneous vasculitis,Vascular purpura",serious,Yes,1970-01-01,france,"recovering/resolving,recovering/resolving"
+24815412,"Bradycardia foetal,Neonatal respiratory distress,Microencephaly,Neonatal behavioural syndrome,Maternal exposure during pregnancy,Foetal growth restriction",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,not recovered/not resolved/ongoing,recovered/resolved,not recovered/not resolved/ongoing,recovered/resolved"
+24816890,Hepatic cytolysis,serious,Yes,1970-01-01,france,recovering/resolving
+24822547,Symptom masked,serious,Yes,1970-01-01,united kingdom,unknown
+24823024,Gastric ulcer,serious,Yes,1970-01-01,germany,recovered/resolved
+24828530,"Altered state of consciousness,Cognitive disorder,Asthenia,Salivary hypersecretion,Overdose",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+24806812,"Sudden onset of sleep,Sleep disorder,Somnolence,Disturbance in attention,General physical health deterioration,Gamma-glutamyltransferase increased",serious,Yes,1970-01-01,germany,"unknown,unknown,unknown,unknown,unknown,unknown"
+24828871,"Syncope,Hyponatraemia,Asthenia,Dizziness,Fall",serious,Yes,1970-01-01,spain,"unknown,unknown,unknown,unknown,unknown"
+24833191,"Mobility decreased,Hypertonia,Parkinsonism,Cognitive disorder,Hyperreflexia,Reduced facial expression,Tardive dyskinesia,Tremor,Fall,Reflexes abnormal",serious,Yes,1970-01-01,united kingdom,"recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving"
+24833204,"Chest pain,Dizziness,Blood pressure systolic decreased,Right ventricular failure,Pleural effusion,Pulmonary congestion,Pneumonia,Pericardial effusion,Renal injury,Cardiorenal syndrome,Lymphadenopathy mediastinal,Pain,Arthralgia,Cystitis escherichia",serious,Yes,1970-01-01,germany,"unknown,recovered/resolved,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+24833425,"Pseudomonas infection,Septic shock,Respiratory failure,Pyrexia,Diarrhoea",serious,Yes,1970-01-01,italy; eu,"fatal,fatal,fatal,unknown,unknown; fatal,fatal,fatal,fatal,fatal"
+24834918,Cerebral haemorrhage,serious,Yes,1970-01-01,germany; eu,unknown
+24835358,Cerebral haemorrhage,serious,Yes,1970-01-01,germany; eu,unknown
+24843792,Cerebral haemorrhage,serious,Yes,1970-01-01,italy,fatal
+24847678,"Confusional state,Fatigue",serious,Yes,1970-01-01,united kingdom,"unknown,unknown"
+24847955,"Coma,Confusional state",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+24853075,"Muscular weakness,Muscle spasms,Paraesthesia,Muscle twitching,Restless legs syndrome",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,recovering/resolving"
+24853349,"Respiratory distress,Lactic acidosis,Atrioventricular block complete,Acute kidney injury,Drug interaction,Overdose",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+24855113,"Acute kidney injury,Hyperkalaemia",serious,Yes,1970-01-01,france,"recovering/resolving,recovered/resolved"
+24858691,"Joint swelling,Dizziness,Oedema peripheral",serious,Yes,1970-01-01,united kingdom,"unknown,recovered/resolved,recovered/resolved"
+24858708,"Menstruation delayed,Intermenstrual bleeding,Menstruation irregular",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+24833163,Hypoglycaemia,serious,Yes,1970-01-01,france,recovered/resolved
+24858723,Ischaemic stroke,serious,Yes,1970-01-01,france,recovered/resolved
+24806776,"Sinus bradycardia,Drug ineffective",serious,Yes,1970-01-01,poland; eu,"unknown,unknown"
+24803463,Hepatic cytolysis,serious,Yes,1970-01-01,france,recovered/resolved with sequelae
+24780599,Coma,serious,Yes,1970-01-01,france,recovered/resolved
+24780680,Acute kidney injury,serious,Yes,1970-01-01,france,recovered/resolved
+24784771,Muscle spasms,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+24784845,"Chest pain,Anxiety,Panic attack",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,recovering/resolving,recovering/resolving"
+24784920,Genital burning sensation,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+24784985,Pemphigoid,serious,Yes,1970-01-01,united kingdom,unknown
+24784989,"Drug interaction,Hypersensitivity",serious,Yes,1970-01-01,united kingdom,"unknown,unknown"
+24787006,"Bradycardia,Medication error",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,unknown"
+24787240,"Muscle twitching,Muscle spasms",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+24787307,Cardiac arrest,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+24787627,"Hypoglycaemia,Acidosis",serious,Yes,1970-01-01,italy,"recovering/resolving,recovering/resolving"
+24788122,"Erectile dysfunction,Condition aggravated,Drug ineffective",serious,Yes,1970-01-01,italy,"recovering/resolving,recovering/resolving,unknown"
+24791327,Cardiac failure,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+24806665,"Foetal growth restriction,Medically induced preterm birth,Maternal exposure during pregnancy",serious,Yes,1970-01-01,france,"not recovered/not resolved/ongoing,recovered/resolved,recovered/resolved"
+24791598,Hepatic cytolysis,serious,Yes,1970-01-01,france,recovering/resolving
+24792345,Atrioventricular block,serious,Yes,1970-01-01,united kingdom,unknown
+24792691,Pseudoporphyria,serious,Yes,1970-01-01,france,recovering/resolving
+24792889,"Hyponatraemia,Hypervolaemia,Cardiac failure",serious,Yes,1970-01-01,spain,"recovered/resolved,recovered/resolved,recovered/resolved"
+24793431,Dyskinesia,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+24795574,"Oxygen saturation decreased,Cardiac failure congestive,Dyspnoea",serious,Yes,1970-01-01,united kingdom,"unknown,recovered/resolved with sequelae,recovered/resolved with sequelae"
+24795755,Acute kidney injury,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+24796067,Leg amputation,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+24796224,Dyskinesia,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+24798336,"Inappropriate antidiuretic hormone secretion,Hyponatraemia,Craniocerebral injury,Haemorrhage intracranial",serious,Yes,1970-01-01,spain,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+24802877,Acute kidney injury,serious,Yes,1970-01-01,france,recovered/resolved
+24803041,Hyponatraemia,serious,Yes,1970-01-01,spain,recovered/resolved
+24803117,Hepatic enzyme increased,serious,Yes,1970-01-01,united kingdom,unknown
+24803128,Haematemesis,serious,Yes,1970-01-01,spain,recovered/resolved
+24791831,Cardiogenic shock,serious,Yes,1970-01-01,united kingdom,unknown
+24963620,"Nocturia,Insomnia,Bradycardia,Hypotension,Suicidal ideation,Hallucination,Depression",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,recovering/resolving,recovered/resolved with sequelae,recovered/resolved with sequelae,recovered/resolved,recovered/resolved,recovered/resolved"
+24858756,"Acute kidney injury,Cardiac arrest,Hyperkalaemia,Lactic acidosis,Hypoxia,Hypotension,Altered state of consciousness,Agitation,Respiratory disorder,Pallor,Peripheral coldness,Renal impairment,Campylobacter gastroenteritis,Bradycardia,Dyskinesia,Muscular weakness",serious,Yes,1970-01-01,RO,"unknown,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown,unknown,unknown,unknown,unknown"
+24860802,"Purpura,Face oedema,Dermatitis exfoliative generalised",serious,Yes,1970-01-01,italy,"recovered/resolved,recovered/resolved,recovered/resolved"
+24913316,"Cardiac failure,Acute kidney injury,Drug interaction",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved"
+24913394,"Erythema,Swelling,Drug ineffective",serious,Yes,1970-01-01,spain,"recovered/resolved,recovered/resolved,recovered/resolved"
+24915088,"Atrial fibrillation,Acute myocardial infarction,Cellulitis,COVID-19,Neutropenia,Urinary tract infection",serious,Yes,1970-01-01,spain,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+24915494,Sinus arrest,serious,Yes,1970-01-01,united kingdom,unknown
+24919026,"Hallucination,Tongue erythema,Dysarthria,Disturbance in attention,Urinary tract infection,Swollen tongue,Disorientation,Cognitive disorder,Somnolence,Emotional disorder",serious,Yes,1970-01-01,spain,"recovered/resolved,unknown,unknown,recovered/resolved,recovered/resolved,unknown,recovered/resolved,recovered/resolved,recovered/resolved,unknown"
+24919227,"Stevens-Johnson syndrome,Asthenia,Somnolence,Decreased appetite",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+24920583,Electrocardiogram QT prolonged,serious,Yes,1970-01-01,france,recovered/resolved
+24921420,"Stevens-Johnson syndrome,Febrile bone marrow aplasia",serious,Yes,1970-01-01,france,"fatal,fatal"
+24921475,Autoimmune myositis,serious,Yes,1970-01-01,france,recovering/resolving
+24925730,Orthostatic hypotension,serious,Yes,1970-01-01,france,recovering/resolving
+24927026,"Erythema,Swelling,Drug ineffective",serious,Yes,1970-01-01,spain,"recovered/resolved,recovered/resolved,unknown"
+24928144,Ankle fracture,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+24935168,"Acute kidney injury,Lactic acidosis,Anaemia",serious,Yes,1970-01-01,france,"recovered/resolved with sequelae,recovered/resolved,recovered/resolved"
+24913162,Subarachnoid haemorrhage,serious,Yes,1970-01-01,france,recovered/resolved
+24935540,"Blood glucose abnormal,Hyperglycaemia; Blood glucose abnormal,Hyperglycaemia,Arthralgia,Joint noise",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+24939539,Acute kidney injury,serious,Yes,1970-01-01,france,recovered/resolved
+24940500,Femur fracture,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+24940531,Delirium,serious,Yes,1970-01-01,canada,recovered/resolved
+24940601,"Upper gastrointestinal haemorrhage,Gastrointestinal injury",serious,Yes,1970-01-01,canada,"fatal,fatal"
+24940932,"Back pain,Cardiac disorder,Carditis,Dental restoration failure,Gastrooesophageal reflux disease",serious,Yes,1970-01-01,canada,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+24940938,"Swelling face,Dizziness,Nausea",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved,recovered/resolved"
+24944728,"Blindness transient,Epistaxis,Drug effective for unapproved indication,Off label use",serious,Yes,1970-01-01,canada,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+24946649,"Kounis syndrome,Stress cardiomyopathy,Drug ineffective",serious,Yes,1970-01-01,italy,"recovered/resolved,recovered/resolved,unknown"
+24947625,"Musculoskeletal stiffness,Decreased appetite,Gait disturbance",serious,Yes,1970-01-01,spain,"recovered/resolved,recovered/resolved,recovered/resolved"
+24952766,"Alanine aminotransferase increased,Allergic sinusitis,Antinuclear antibody positive,Arthralgia,Arthritis,Arthropathy,Blood iron decreased,Blood uric acid increased,C-reactive protein increased,Condition aggravated,Cyst,Hepatic enzyme increased,Injection site pain,Injection site warmth,Joint effusion,Joint swelling,Nephrolithiasis,Oedema,Osteoarthritis,Pain,Pain in extremity,Psoriasis,Pyrexia,Rash,Renal disorder,Sepsis,Synovial disorder,Synovitis,Tendonitis,Urinary tract infection,Vitamin B12 decreased,Incorrect dose administered,Drug ineffective,Device issue,Wrong technique in device usage process",serious,Yes,1970-01-01,canada,"unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+24952834,"Foetal growth restriction,Normal newborn,Term birth,Maternal exposure during pregnancy",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+24953039,Wheezing,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+24959215,"Nephrolithiasis,Allergic sinusitis,Alanine aminotransferase increased,Antinuclear antibody positive,Arthralgia,Arthritis,Arthropathy,Blood iron decreased,Blood uric acid increased,C-reactive protein increased,Condition aggravated,Cyst,Hepatic enzyme increased,Injection site pain,Injection site warmth,Joint effusion,Joint swelling,Oedema,Osteoarthritis,Pain,Pain in extremity,Psoriasis,Pyrexia,Rash,Renal disorder,Sepsis,Synovial disorder,Synovitis,Tendonitis,Urinary tract infection,Vitamin B12 decreased,Drug ineffective,Incorrect dose administered",serious,Yes,1970-01-01,canada,"unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+24939529,Blood glucose decreased,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+24860343,Neuropathy peripheral,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+24909055,Acute kidney injury,serious,Yes,1970-01-01,france,recovering/resolving
+24908919,"Melaena,Rectal haemorrhage,Anaemia",serious,Yes,1970-01-01,italy,"unknown,unknown,recovering/resolving"
+24860813,Drug ineffective,serious,Yes,1970-01-01,canada,unknown
+24861349,Cholestasis,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+24864994,Orthostatic hypotension,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+24865163,Atrioventricular block complete,serious,Yes,1970-01-01,united kingdom,unknown
+24865641,"Hypotension,Malaise,Fall",serious,Yes,1970-01-01,france,"recovering/resolving,recovering/resolving,recovering/resolving"
+24865801,"Chronic obstructive pulmonary disease,Dyspnoea",serious,Yes,1970-01-01,united kingdom,"unknown,recovered/resolved"
+24866816,Pulmonary embolism,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+24871166,Hypocalcaemia,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+24871216,"Atrial fibrillation,Hypokalaemia",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+24872990,"Enterococcal infection,Neutropenia,Pancytopenia,Thrombocytopenia,Leukopenia,Anaemia,Normochromic normocytic anaemia,Escherichia infection,Pyrexia",serious,Yes,1970-01-01,belgium; eu,"unknown,unknown,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown,unknown,recovered/resolved"
+24876245,"Sleep paralysis,Skin irritation,Alopecia,Fatigue,Nightmare",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovering/resolving,recovering/resolving,recovering/resolving,recovered/resolved"
+24887289,Hyperkalaemia,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+24887406,"Lung disorder,Thrombocytopenia,Pneumonitis,Bronchopulmonary aspergillosis",serious,Yes,1970-01-01,france,"fatal,unknown,unknown,unknown"
+24909030,"Palpitations,Atrial fibrillation,Drug ineffective",serious,Yes,1970-01-01,italy,"recovered/resolved,recovered/resolved,recovered/resolved"
+24887784,"Poisoning deliberate,Altered state of consciousness,Hypoxia,Hypothermia,Bradycardia",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+24888268,Clostridium difficile colitis,serious,Yes,1970-01-01,france,recovered/resolved
+24888443,"Hypoacusis,Ototoxicity",serious,Yes,1970-01-01,united kingdom,"unknown,unknown"
+24892198,"Haematemesis,Gastric ischaemia,Intestinal ischaemia,Oesophageal stenosis",serious,Yes,1970-01-01,france,"fatal,fatal,fatal,fatal"
+24893439,Acute kidney injury,serious,Yes,1970-01-01,united kingdom,unknown
+24898140,Confusional state,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+24898322,"Gouty arthritis,Medication error",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,unknown"
+24902753,"Small for dates baby,Foetal exposure during pregnancy",serious,Yes,1970-01-01,germany,"recovering/resolving,unknown"
+24902758,"Pharyngeal swelling,Anaphylactic reaction",serious,Yes,1970-01-01,united kingdom,"fatal,not recovered/not resolved/ongoing"
+24907505,"Lactic acidosis,Acute kidney injury",serious,Yes,1970-01-01,france,"fatal,fatal"
+24907834,Urinary incontinence,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+24908264,"Acute kidney injury,Hyponatraemia,Atrioventricular block,Drug interaction",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovering/resolving,recovering/resolving"
+24908454,"Gastrointestinal ulcer haemorrhage,Pancreatitis acute,Hepatitis cholestatic,Congenital aplasia",serious,Yes,1970-01-01,france,"recovered/resolved,recovering/resolving,recovering/resolving,recovered/resolved"
+24908666,Melaena,serious,Yes,1970-01-01,italy,recovered/resolved
+24888230,Hypotension,serious,Yes,1970-01-01,france,recovering/resolving
+25132371,"Hypercapnic coma,Acute kidney injury,Drug abuse,Neurological decompensation,Respiratory acidosis,Toxicity to various agents,Drug interaction",serious,Yes,1970-01-01,germany,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25132695,"Thrombocytopenia,Haematoma muscle,Condition aggravated,Anaemia",serious,Yes,1970-01-01,france,"recovered/resolved,recovering/resolving,recovering/resolving,recovered/resolved"
+25133337,"Cardiac failure acute,Sinus bradycardia",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+25357821,"Labelled drug-drug interaction issue,Central nervous system haemorrhage,Drug interaction",serious,Yes,1970-01-01,poland,"unknown,unknown,unknown"
+25358018,Polyarthritis,serious,Yes,1970-01-01,france,recovering/resolving
+25358067,"Atrioventricular block,Bradycardia,Overdose",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved"
+25358250,Off label use,serious,Yes,1970-01-01,UA,unknown
+25362159,"Acute kidney injury,Oedema peripheral",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+25366264,Cyanopsia,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+25367757,"Myocardial infarction,Atrial fibrillation,Cardiac failure chronic,Dyslipidaemia,Cardiac failure,Drug abuse,Off label use",serious,Yes,1970-01-01,poland,"unknown,unknown,unknown,unknown,recovering/resolving,unknown,unknown"
+25372181,"Acute kidney injury,Rhabdomyolysis,Hyperkalaemia,Blood thyroid stimulating hormone increased,Hepatic function abnormal,Metabolic acidosis,Decreased appetite,Diarrhoea,Labelled drug-drug interaction issue",serious,Yes,1970-01-01,belgium; eu,"recovered/resolved,recovered/resolved,recovered/resolved,not recovered/not resolved/ongoing,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown"
+25376854,"Serotonin syndrome,Neuroleptic malignant syndrome",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25378495,Hepatitis acute,serious,Yes,1970-01-01,france,recovering/resolving
+25381810,"Ventricular arrhythmia,Drug interaction",serious,Yes,1970-01-01,poland,"unknown,unknown"
+25381915,"Femoral neck fracture,Dizziness,Fall",serious,Yes,1970-01-01,united kingdom,"unknown,unknown,recovered/resolved"
+25381958,"Haemoptysis,Contusion",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25356717,"Motor dysfunction,Myalgia",serious,Yes,1970-01-01,italy,"recovering/resolving,recovering/resolving"
+25382381,Drug ineffective,serious,Yes,1970-01-01,germany,unknown
+25388525,"Extrasystoles,Heart rate decreased,Peripheral coldness,Fatigue,Sleep disorder,Alopecia,Dizziness,Abdominal distension",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,unknown,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown,unknown"
+25388850,Clostridium difficile infection,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+25389249,"Drug ineffective,Therapy non-responder,Intentional product use issue,Off label use",serious,Yes,1970-01-01,france,"unknown,unknown,unknown,unknown"
+25389536,"Vomiting,Nausea,Drug ineffective",serious,Yes,1970-01-01,spain,"unknown,unknown,unknown"
+25389670,"Atrial fibrillation,Hyperthyroidism,Ventricular tachycardia,Mitral valve incompetence",serious,Yes,1970-01-01,united states,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25393094,"Hypertriglyceridaemia,Off label use",serious,Yes,1970-01-01,italy,"unknown,unknown"
+25393833,"Multiple acyl-coenzyme A dehydrogenase deficiency,Wheelchair user,Muscular weakness,Dysphagia",serious,Yes,1970-01-01,sweden,"unknown,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown"
+25393936,Acute kidney injury,serious,Yes,1970-01-01,italy,fatal
+25394964,"Gastrointestinal disorder,Acute kidney injury,Lactic acidosis,Hyperkalaemia,Shock",serious,Yes,1970-01-01,france,"fatal,fatal,fatal,fatal,fatal"
+25395270,Liver function test abnormal,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25400327,Haematochezia,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25400397,Acute kidney injury,serious,Yes,1970-01-01,united kingdom,unknown
+25400812,"Fatigue,Lethargy",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25388281,"Diarrhoea,Renal pain,Anaemia,Pruritus,Rash",serious,Yes,1970-01-01,portugal,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25401071,"Suicide attempt,Toxicity to various agents,Bradycardia",serious,Yes,1970-01-01,poland,"recovered/resolved,recovered/resolved,recovered/resolved"
+25355693,"Electrocardiogram QRS complex shortened,Suicide attempt,Intentional overdose",serious,Yes,1970-01-01,HR,"unknown,unknown,unknown"
+25355021,"Sepsis,Poisoning",serious,Yes,1970-01-01,united kingdom,"fatal,recovered/resolved"
+25317988,"Somnolence,Drug ineffective",serious,Yes,1970-01-01,italy,"recovered/resolved,unknown"
+25318310,"Acidosis,Oliguria,Vomiting,Diarrhoea",serious,Yes,1970-01-01,italy,"recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving"
+25318420,"Acute myocardial infarction,Acute coronary syndrome",serious,Yes,1970-01-01,united kingdom,"unknown,recovered/resolved"
+25318424,Diplopia,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25318484,Acute kidney injury,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25318568,"Premature baby,Low birth weight baby,Maternal exposure during pregnancy",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved"
+25321874,IVth nerve paralysis,serious,Yes,1970-01-01,united kingdom,unknown
+25323837,Pancreatitis,serious,Yes,1970-01-01,germany,recovered/resolved
+25327402,"Fall,Contusion,Craniofacial fracture,Mobility decreased,Renal impairment,Inappropriate antidiuretic hormone secretion,Medication error,Immobile,Blood pressure decreased,Dizziness,Constipation,Fatigue,Lethargy,Dysphagia,Hyponatraemia,Prescribed overdose,Fear of falling,Incorrect dose administered; Craniofacial fracture,Inappropriate antidiuretic hormone secretion,Fall,Medication error,Contusion,Mobility decreased,Renal impairment,Immobile,Hyponatraemia,Lethargy,Blood pressure decreased,Dizziness,Constipation,Fatigue,Dysphagia,Prescribed overdose,Fear of falling,Incorrect dose administered",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown,recovered/resolved,recovered/resolved,unknown,unknown,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown,recovered/resolved,unknown,unknown; recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown,unknown,recovered/resolved,recovered/resolved,unknown,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown,unknown"
+25327503,Agranulocytosis,serious,Yes,1970-01-01,france,recovered/resolved
+25327507,"Cardiac failure,Angina pectoris,Hypokalaemia,Urinary incontinence,Pelvic organ prolapse,Polyuria,Heart rate decreased,Peripheral coldness,Insomnia,Fatigue,Asthenia,Diarrhoea",serious,Yes,1970-01-01,france,"unknown,unknown,unknown,unknown,unknown,not recovered/not resolved/ongoing,unknown,unknown,unknown,unknown,unknown,not recovered/not resolved/ongoing"
+25333893,"Urinary retention,Dysuria,Oedema peripheral,Product substitution,Weight increased,Oxygen saturation decreased",serious,Yes,1970-01-01,france,"unknown,recovered/resolved,recovered/resolved,unknown,recovered/resolved,recovered/resolved"
+25333958,"Motor dysfunction,Myalgia",serious,Yes,1970-01-01,italy,"recovering/resolving,recovering/resolving"
+25355679,"Melaena,Abdominal pain,Malaise",serious,Yes,1970-01-01,spain,"recovered/resolved,recovered/resolved,recovered/resolved"
+25335387,"Angioedema,Drug interaction,Diarrhoea",serious,Yes,1970-01-01,france,"unknown,unknown,unknown"
+25336046,"Oesophageal candidiasis,Oral candidiasis",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+25339473,Peripheral swelling,serious,Yes,1970-01-01,united kingdom,unknown
+25339477,Calculus urinary,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+25340570,"Tinnitus,Tachycardia",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,unknown"
+25340982,Renal impairment,serious,Yes,1970-01-01,portugal; eu,recovering/resolving; recovered/resolved
+25341255,"Arrhythmia,Serotonin syndrome,Ventricular arrhythmia,Disease risk factor,Drug interaction,Drug-disease interaction,Nausea,Vomiting,Dehydration,Electrolyte imbalance,No adverse event",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+25345749,Loss of consciousness,serious,Yes,1970-01-01,italy,recovering/resolving
+25346246,"Hypomagnesaemia,Hypokalaemia",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25350246,Anaphylactic reaction,serious,Yes,1970-01-01,france,recovered/resolved
+25351249,"Sinoatrial block,Accidental overdose,Hypotension",serious,Yes,1970-01-01,france,"recovering/resolving,recovering/resolving,recovering/resolving"
+25351254,"Haemorrhagic stroke,Urinary retention,Hypertension",serious,Yes,1970-01-01,france,"recovered/resolved with sequelae,recovered/resolved,recovered/resolved with sequelae"
+25351450,"Eyelid injury,Rash scarlatiniform,Pruritus",serious,Yes,1970-01-01,france,"not recovered/not resolved/ongoing,recovering/resolving,recovering/resolving"
+25352070,Drug interaction,serious,Yes,1970-01-01,united kingdom,unknown
+25336030,Acute generalised exanthematous pustulosis,serious,Yes,1970-01-01,france,recovered/resolved
+25310526,"Depression,Nausea,Dyspnoea,Panic attack",serious,Yes,1970-01-01,united kingdom,"recovering/resolving,recovering/resolving,recovering/resolving,recovered/resolved"
+25404945,"Cardiogenic shock,Poisoning,Overdose",serious,Yes,1970-01-01,france; eu,"unknown,unknown,unknown"
+25406074,Drug reaction with eosinophilia and systemic symptoms,serious,Yes,1970-01-01,france,recovered/resolved
+25454410,"Alanine aminotransferase increased,Pain,Pyrexia,Transaminases increased,Condition aggravated",serious,Yes,1970-01-01,italy,"recovered/resolved with sequelae,recovered/resolved,recovered/resolved,recovered/resolved with sequelae,recovered/resolved with sequelae"
+25454690,"Cleft palate,Atrial septal defect,Cardiac hypertrophy,Large for dates baby,Foetal exposure during pregnancy; Cleft palate,Atrial septal defect,Cardiac hypertrophy,Large for dates baby,Foetal exposure during pregnancy,Hypertrophic cardiomyopathy,Cardiac septal hypertrophy",serious,Yes,1970-01-01,germany; eu,"unknown,recovered/resolved,unknown,unknown,unknown; unknown,recovered/resolved,unknown,unknown,recovered/resolved,unknown,unknown"
+25455490,"Hypotony of eye,Seizure,Myocardial infarction,Hyporeflexia,Musculoskeletal stiffness,Asthenia,Muscular weakness",serious,Yes,1970-01-01,poland,"unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+25455510,Therapy non-responder,serious,Yes,1970-01-01,canada,unknown
+25459553,Pneumonitis,serious,Yes,1970-01-01,spain; eu,not recovered/not resolved/ongoing
+25459633,Dyslipidaemia,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+25459724,"Neuroleptic malignant syndrome,Hallucinations, mixed,Hypokalaemia,Serotonin syndrome,Disorientation,Agitation,Cold sweat,Pyrexia,Apraxia,Resting tremor,Intention tremor,Postural tremor,Dysarthria,Chills,Blood creatine phosphokinase increased,Hypernatraemia",serious,Yes,1970-01-01,germany,"recovered/resolved,recovered/resolved,recovered/resolved,unknown,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25460310,"Condition aggravated,Ventricle rupture",serious,Yes,1970-01-01,RO,"unknown,unknown"
+25461380,"Febrile bone marrow aplasia,Septic shock",serious,Yes,1970-01-01,france,"fatal,fatal"
+25461442,"Spontaneous haematoma,Off label use",serious,Yes,1970-01-01,italy,"recovered/resolved,recovered/resolved"
+25461487,Serotonin syndrome,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+25463792,Polyneuropathy,serious,Yes,1970-01-01,germany,not recovered/not resolved/ongoing
+25463940,"Anaemia,Haemarthrosis,Pain",serious,Yes,1970-01-01,eu,"recovering/resolving,recovered/resolved,recovered/resolved"
+25454348,Neuropathy peripheral,serious,Yes,1970-01-01,united kingdom,unknown
+25464187,"Premature delivery,Exposure during pregnancy",serious,Yes,1970-01-01,SA,"unknown,unknown"
+25464251,"Cerebrovascular accident,Disability,Hyperkalaemia,Nervous system disorder,Vomiting,Therapy cessation,Drug dose titration not performed,Product prescribing issue",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25464386,"Premature baby,Foetal exposure during pregnancy,Underweight,Respiratory disorder neonatal,Multiple congenital abnormalities,Heart rate decreased,Teratogenicity",serious,Yes,1970-01-01,SA,"unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+25464802,"Renal impairment,Neoplasm progression",serious,Yes,1970-01-01,spain,"unknown,unknown"
+25465662,"Angioedema,Oedema,Respiratory disorder,Diarrhoea",serious,Yes,1970-01-01,france; eu,"unknown,unknown,unknown,unknown"
+25470506,Acute hepatic failure,serious,Yes,1970-01-01,france,recovered/resolved
+25474438,"Ileus paralytic,Anaemia",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved"
+25477178,Acute myocardial infarction,serious,Yes,1970-01-01,spain,recovered/resolved
+25482289,Skin reaction,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+25483112,"Asthenia,Cough,Dyspnoea,Muscular weakness,Myositis,Pneumonia,Visual impairment",serious,Yes,1970-01-01,sweden,"fatal,fatal,fatal,fatal,fatal,fatal,fatal"
+25483406,"Encephalopathy,Acute kidney injury,Overdose",serious,Yes,1970-01-01,france,"fatal,fatal,fatal"
+25484278,"Acute kidney injury,Disorientation,Hypotension",serious,Yes,1970-01-01,spain,"recovering/resolving,recovered/resolved,recovered/resolved"
+25486746,"Device related infection,Osteoarthritis,Knee arthroplasty,Anaemia postoperative",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown"
+25487893,"Hyperkalaemia,Drug interaction",serious,Yes,1970-01-01,france,"unknown,unknown"
+25464227,"Leriche syndrome,Ischaemic nephropathy,Spleen ischaemia,Peripheral arterial occlusive disease,Ulnar nerve injury,Peripheral artery bypass",serious,Yes,1970-01-01,poland,"unknown,unknown,unknown,unknown,unknown,unknown"
+25405117,Diplegia,serious,Yes,1970-01-01,france,recovering/resolving
+25453840,"Suicide attempt,Bradycardia,Toxicity to various agents",serious,Yes,1970-01-01,poland,"unknown,recovering/resolving,recovering/resolving"
+25453725,Duodenal ulcer,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25409056,"Atrial fibrillation,Bradycardia,Sinus node dysfunction,Overdose,Drug ineffective,Chronotropic incompetence,Intentional product use issue,Product use issue,Off label use",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,unknown,unknown,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25409237,Acute kidney injury,serious,Yes,1970-01-01,france,recovered/resolved
+25409243,Subacute cutaneous lupus erythematosus,serious,Yes,1970-01-01,france,recovered/resolved
+25409374,"Brain fog,Medication error",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,unknown"
+25409428,"Dyspnoea,Medication error",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,unknown"
+25410761,Acute kidney injury,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25411668,"Hypertensive crisis,Dizziness",serious,Yes,1970-01-01,united kingdom,"recovering/resolving,unknown"
+25412577,Drug ineffective,serious,Yes,1970-01-01,italy,unknown
+25422712,"Drug resistance,Blood pressure increased,Drug ineffective,Off label use",serious,Yes,1970-01-01,italy,"unknown,unknown,recovering/resolving,unknown"
+25428113,"Walking aid user,Arthralgia,Muscle tightness,Pain in extremity,Off label use",serious,Yes,1970-01-01,united kingdom,"recovering/resolving,recovering/resolving,recovered/resolved,recovering/resolving,unknown"
+25428644,Drug ineffective,serious,Yes,1970-01-01,poland,unknown
+25428646,"Fluid retention,Hypertension,Osteoporosis,Ocular hyperaemia,Weight increased,Arthralgia",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25432209,Delirium,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25453820,Bradycardia,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25432749,"Syncope,Fatigue,Fibrin D dimer increased",serious,Yes,1970-01-01,germany,"recovered/resolved,not recovered/not resolved/ongoing,unknown"
+25437825,"Leriche syndrome,Peripheral artery occlusion,Infarction,Peripheral ischaemia,Peripheral arterial occlusive disease,Splenic infarction,Renal infarct",serious,Yes,1970-01-01,poland,"unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+25438412,"Fall,Epistaxis",serious,Yes,1970-01-01,france,"fatal,fatal"
+25439832,Acute kidney injury,serious,Yes,1970-01-01,italy,recovered/resolved
+25442830,"Supraventricular tachycardia,Condition aggravated",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25443131,"Asthenia,Gait disturbance,Speech disorder,Sinus bradycardia,Hypotension,Product administration error",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25443354,"Mixed liver injury,Condition aggravated",serious,Yes,1970-01-01,france,"recovering/resolving,recovering/resolving"
+25444366,"Myositis,Liver disorder",serious,Yes,1970-01-01,france,"recovering/resolving,recovered/resolved"
+25444430,"Vertebrobasilar stroke,Urinary tract infection,Confusional state,Hyponatraemia",serious,Yes,1970-01-01,belgium,"recovered/resolved,recovered/resolved,recovered/resolved,not recovered/not resolved/ongoing"
+25445448,"Cholestasis,Rash maculo-papular",serious,Yes,1970-01-01,france,"recovering/resolving,recovering/resolving"
+25448818,"Disorientation,Confusional state,Palpitations,Sedation",serious,Yes,1970-01-01,united kingdom,"unknown,unknown,unknown,unknown"
+25450050,"Hypotension,Bradycardia,Renal failure,Toxicity to various agents,Intentional overdose,Suicide attempt,Shock,Somnolence",serious,Yes,1970-01-01,france,"unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+25453501,"Intestinal villi atrophy,Intestinal intraepithelial lymphocytes increased,Gastrointestinal disorder,Enterocolitis,Diarrhoea,Weight decreased",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25453723,Joint swelling,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+25432788,Chest discomfort,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25310411,"Asthenia; Asthenia,Anaemia,Wolff-Parkinson-White syndrome,Hyponatraemia",serious,Yes,1970-01-01,poland; eu,"not recovered/not resolved/ongoing; recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25307220,"Cardiac failure,Angina pectoris,Hypokalaemia,Pelvic organ prolapse,Heart rate decreased,Peripheral coldness,Insomnia,Fatigue,Asthenia,Polyuria,Diarrhoea,Urinary incontinence,Intentional product use issue,Intentional product misuse",serious,Yes,1970-01-01,france,"unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown,unknown,unknown"
+25299145,"Rash maculo-papular,Hepatic cytolysis,Acute kidney injury",serious,Yes,1970-01-01,france,"recovering/resolving,recovering/resolving,recovered/resolved"
+25166634,Hypokalaemia,serious,Yes,1970-01-01,france,recovered/resolved
+25166741,Gynaecomastia,serious,Yes,1970-01-01,france,recovered/resolved
+25166932,Migraine,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25170438,"Seizure,Arthralgia,Discomfort,Skin burning sensation,Joint effusion,Dyspnoea,Anxiety,Tremor,Nausea,Paraesthesia,Myalgia,Chills,Hypoaesthesia,Blood pressure increased,Reaction to excipient,Exposure via partner,Adverse drug reaction,Exposure via inhalation,Accidental exposure to product,Product complaint,Product formulation issue,Product substitution issue",serious,Yes,1970-01-01,FI,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,unknown,unknown,not recovered/not resolved/ongoing,unknown,unknown,unknown,unknown,unknown"
+25170910,Hypotension,serious,Yes,1970-01-01,france,recovered/resolved
+25171388,"Maternal exposure during pregnancy,Premature baby,Low birth weight baby",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved"
+25171693,"Acute kidney injury,Sinus bradycardia,Hypotension,Disturbance in attention,Wrong patient received product",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25172780,Rash morbilliform,serious,Yes,1970-01-01,france,recovering/resolving
+25176112,Lip oedema,serious,Yes,1970-01-01,france,recovered/resolved
+25176655,"Atrial fibrillation,Heart rate increased",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25177139,"Acute kidney injury,Dysphagia,General physical health deterioration",serious,Yes,1970-01-01,france,"fatal,fatal,fatal"
+25181463,"Chest pain,Condition aggravated,Orthostatic hypotension",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved,recovered/resolved"
+25181557,"Acute kidney injury,Hypotension,Atrioventricular block",serious,Yes,1970-01-01,france,"recovering/resolving,recovering/resolving,recovering/resolving"
+25165561,"Agranulocytosis,Cholestatic liver injury",serious,Yes,1970-01-01,france,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25181724,"Ileus,Abdominal pain",serious,Yes,1970-01-01,germany,"recovering/resolving,recovering/resolving"
+25187835,"Suicide attempt,Loss of consciousness,Suicidal ideation,Hallucination, auditory,Cerebral infarction,Drug interaction",serious,Yes,1970-01-01,germany,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown,unknown"
+25191358,Tubulointerstitial nephritis,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+25191362,"Chronic kidney disease,Lactic acidosis",serious,Yes,1970-01-01,spain,"recovered/resolved,recovered/resolved"
+25191366,"Intestinal haematoma,Renal haematoma,Pyelonephritis acute,Haematuria",serious,Yes,1970-01-01,france,"recovering/resolving,recovering/resolving,recovered/resolved,recovered/resolved"
+25191370,Amaurosis,serious,Yes,1970-01-01,france,recovered/resolved
+25191382,Acute kidney injury,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+25197782,"Vertigo,Visual impairment,Diplopia,Drug monitoring procedure not performed,Aura,Balance disorder,Gait disturbance,Dizziness",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+25198763,"Respiratory syncytial virus infection,Drug interaction,Overdose",serious,Yes,1970-01-01,france,"unknown,unknown,unknown"
+25202021,Bone marrow failure,serious,Yes,1970-01-01,france,recovered/resolved
+25202610,Erythema,serious,Yes,1970-01-01,france,recovering/resolving
+25206298,Therapeutic response changed,serious,Yes,1970-01-01,germany,recovered/resolved
+25206340,"Pancytopenia,Acute kidney injury",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+25206481,Linear IgA disease,serious,Yes,1970-01-01,france,recovered/resolved
+25182125,Syncope,serious,Yes,1970-01-01,italy,recovered/resolved
+25206508,"Myasthenia gravis,Faeces discoloured,Respiratory failure,Death,Toxicity to various agents",serious,Yes,1970-01-01,eu,"fatal,fatal,fatal,fatal,fatal"
+25164055,Pancreatitis acute,serious,Yes,1970-01-01,france,recovered/resolved
+25163868,"Hyperthyroidism,Blood thyroid stimulating hormone abnormal,Muscle spasms,Oedema peripheral",serious,Yes,1970-01-01,germany,"unknown,not recovered/not resolved/ongoing,unknown,unknown"
+25134409,"Transient ischaemic attack,Dysarthria",serious,Yes,1970-01-01,italy,"recovering/resolving,recovering/resolving"
+25134451,Pemphigoid,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+25134452,Infusion related reaction,serious,Yes,1970-01-01,italy,recovered/resolved
+25134771,Muscle spasms,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25134870,"Hepatic cytolysis,Hepatitis,Epistaxis,Paraesthesia oral,Dry mouth,Weight decreased,Decreased appetite",serious,Yes,1970-01-01,france,"recovering/resolving,recovered/resolved,not recovered/not resolved/ongoing,unknown,unknown,unknown,unknown"
+25137541,Cardiogenic shock,serious,Yes,1970-01-01,france,recovering/resolving
+25137551,"Thrombocytopenia,Autoimmune haemolytic anaemia",serious,Yes,1970-01-01,france,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25137573,Immune thrombocytopenia,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+25137580,"Sinus tachycardia,Syncope,Somnolence,Malaise; Sinus tachycardia,Syncope,Somnolence,Malaise,Confusional state,Dysarthria",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved; recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown"
+25137726,"Sepsis,Nephrotic syndrome",serious,Yes,1970-01-01,italy,"recovered/resolved,recovered/resolved"
+25137754,Endocarditis staphylococcal,serious,Yes,1970-01-01,france,fatal
+25137777,Clostridium difficile colitis,serious,Yes,1970-01-01,italy,recovered/resolved
+25137866,"Renal failure,Drug reaction with eosinophilia and systemic symptoms,Rash morbilliform,Periorbital oedema,Lymphadenopathy,Eosinophilia",serious,Yes,1970-01-01,italy,"recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving"
+25164028,"Fournier^s gangrene,Septic shock",serious,Yes,1970-01-01,france,"fatal,fatal"
+25139255,"Confusional state,Hypotension",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+25139563,Subdural haematoma,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25143695,Lactic acidosis,serious,Yes,1970-01-01,italy,recovered/resolved
+25143922,"Cardiac amyloidosis,Loss of consciousness,Orthostatic hypotension,Dyspnoea,Chest pain,Hypokalaemia,Circulatory collapse",serious,Yes,1970-01-01,united kingdom,"unknown,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25143930,Hepatitis,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25144761,"Lactic acidosis,Shock,Acute kidney injury,Poisoning deliberate",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25144939,Pyrexia,serious,Yes,1970-01-01,belgium,recovered/resolved
+25148867,"Immune-mediated lung disease,Dysphagia,Hypotension",serious,Yes,1970-01-01,germany,"recovered/resolved,recovered/resolved,recovered/resolved"
+25149267,Hyperkalaemia,serious,Yes,1970-01-01,italy,recovered/resolved
+25149308,"Neuroleptic malignant syndrome,Drug interaction",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+25153169,"Foetal growth restriction,Maternal exposure during pregnancy,Term birth,Normal newborn",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25154394,"Haemorrhage intracranial,Thrombocytopenia",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,recovered/resolved"
+25159299,"Syncope,Fall,Gait disturbance,Dizziness",serious,Yes,1970-01-01,germany,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25163535,"Renal impairment,Gastrointestinal haemorrhage",serious,Yes,1970-01-01,poland,"recovering/resolving,recovering/resolving"
+25139308,Joint swelling,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25211549,Liver injury,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25213392,"Wheezing,Dyspnoea,Fatigue,Malaise",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,unknown,unknown,unknown"
+25216918,Skin erosion,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+25259138,"Hyponatraemia,Confusional state,Fatigue,Nausea",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,recovered/resolved with sequelae,not recovered/not resolved/ongoing,recovering/resolving"
+25259190,"Hypotension,Bradycardia",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+25262968,"Erectile dysfunction,Hot flush",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25263047,"Dyspnoea,Hypotension",serious,Yes,1970-01-01,italy,"fatal,fatal"
+25263173,"Craniofacial fracture,Inappropriate antidiuretic hormone secretion,Immobile,Fatigue,Dizziness,Fall,Mobility decreased,Constipation,Dysphagia,Contusion,Fear of falling,Wrong dose,Incorrect dose administered",serious,Yes,1970-01-01,germany,"unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown,unknown"
+25265598,Sudden death,serious,Yes,1970-01-01,germany,fatal
+25265690,"Rash macular,Pruritus,Throat irritation",serious,Yes,1970-01-01,portugal,"recovered/resolved,recovered/resolved,recovered/resolved"
+25265786,"Heart rate decreased,Sudden hearing loss,Fatigue,Peripheral coldness,Pruritus",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,not recovered/not resolved/ongoing"
+25265801,"IgA nephropathy,IVth nerve paralysis,Drug ineffective,COVID-19",serious,Yes,1970-01-01,united kingdom,"unknown,unknown,unknown,unknown"
+25271690,Myositis,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25272045,"Medication error,Asthenia",serious,Yes,1970-01-01,united kingdom,"unknown,not recovered/not resolved/ongoing"
+25277387,"Gastrooesophageal reflux disease,Paraesthesia",serious,Yes,1970-01-01,united kingdom,"recovering/resolving,recovering/resolving"
+25278828,"Cardiac failure congestive,Sepsis,Acute myeloid leukaemia,Multiple organ dysfunction syndrome,Disease progression,Thrombocytopenia",serious,Yes,1970-01-01,italy,"fatal,fatal,fatal,fatal,fatal,not recovered/not resolved/ongoing"
+25258902,"Electrocardiogram QT prolonged,Diarrhoea",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+25282363,Hepatic cytolysis,serious,Yes,1970-01-01,france,recovering/resolving
+25282819,"Haemorrhage intracranial,Thrombocytopenia",serious,Yes,1970-01-01,united kingdom,"not recovered/not resolved/ongoing,recovered/resolved"
+25282914,"Colitis,Febrile bone marrow aplasia",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+25282958,"Agranulocytosis,Neutropenic sepsis,Abdominal pain,Nausea",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,unknown,unknown,unknown"
+25286328,Loss of consciousness,serious,Yes,1970-01-01,italy,recovering/resolving
+25286488,"Acute kidney injury,Anaemia",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved"
+25286888,"Hypokalaemia,Hyponatraemia,Osmotic demyelination syndrome,Confusional state,Electrolyte imbalance,Somnolence",serious,Yes,1970-01-01,united kingdom,"recovered/resolved with sequelae,recovered/resolved with sequelae,unknown,unknown,unknown,unknown"
+25286895,Herpes zoster,serious,Yes,1970-01-01,france,recovered/resolved with sequelae
+25287192,"Hypertension,Heart rate irregular,Hyperhidrosis",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved,recovered/resolved"
+25287381,"Transaminases abnormal,Liver function test abnormal",serious,Yes,1970-01-01,united kingdom,"unknown,unknown"
+25287571,Hyponatraemia,serious,Yes,1970-01-01,united kingdom,recovered/resolved
+25287807,"Hypomagnesaemia,Hypocalcaemia,Electrocardiogram QT prolonged",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved"
+25298788,"Fall,Acute kidney injury,Hypotension,Dysarthria,Diarrhoea,Hallucination,Hypokalaemia,Syncope,Electrolyte imbalance,Hyponatraemia,Restlessness",serious,Yes,1970-01-01,eu,"recovered/resolved,unknown,unknown,unknown,unknown,unknown,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown"
+25299031,Erectile dysfunction,serious,Yes,1970-01-01,spain,recovering/resolving
+25282743,"Nightmare,Acute kidney injury,Hallucination, visual",serious,Yes,1970-01-01,france,"not recovered/not resolved/ongoing,not recovered/not resolved/ongoing,recovered/resolved"
+25258834,"Septic shock,Atrial fibrillation,Renal failure,Respiratory failure,Thrombocytopenia,Hypokalaemia,Sepsis,Seizure,Malignant neoplasm progression,Anaemia",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown,recovered/resolved,unknown,unknown"
+25258556,Angioedema,serious,Yes,1970-01-01,united kingdom,recovering/resolving
+25256153,"Electrocardiogram QRS complex shortened,Suicide attempt,Intentional overdose",serious,Yes,1970-01-01,HR,"unknown,unknown,unknown"
+25217031,"IVth nerve paralysis,IgA nephropathy,Drug ineffective,COVID-19",serious,Yes,1970-01-01,eu,"unknown,unknown,unknown,unknown"
+25217359,Interstitial lung disease,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+25218216,Dry mouth,serious,Yes,1970-01-01,united kingdom,not recovered/not resolved/ongoing
+25223687,"Oedema peripheral,Drug ineffective,Drug effective for unapproved indication",serious,Yes,1970-01-01,italy,"not recovered/not resolved/ongoing,unknown,recovered/resolved"
+25224052,"Hyperthyroidism,Neutropenia,Heart rate increased,Sinus tachycardia,Therapeutic response decreased",serious,Yes,1970-01-01,italy,"unknown,unknown,unknown,unknown,unknown"
+25229228,"Swelling,Rash,Back pain",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved,recovering/resolving"
+25229565,"Hypoglycaemia neonatal,Neonatal respiratory distress,Maternal exposure during pregnancy",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved"
+25229672,"Hypotension,Respiratory failure,Bradycardia,Intentional product misuse",serious,Yes,1970-01-01,germany,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25229871,Renal tubular disorder,serious,Yes,1970-01-01,france,not recovered/not resolved/ongoing
+25233240,Thrombocytopenia,serious,Yes,1970-01-01,france,unknown
+25234657,"Shock haemorrhagic,Retroperitoneal haematoma,Blood creatinine increased,Abdominal rigidity,Abdominal distension,Activated partial thromboplastin time shortened,Haemoglobin decreased,International normalised ratio increased,Overdose",serious,Yes,1970-01-01,france,"unknown,not recovered/not resolved/ongoing,unknown,unknown,unknown,unknown,unknown,recovered/resolved,recovered/resolved"
+25238700,Hypothyroidism,serious,Yes,1970-01-01,germany,not recovered/not resolved/ongoing
+25239144,"Chronic obstructive pulmonary disease,Alanine aminotransferase increased",serious,Yes,1970-01-01,united kingdom,"unknown,unknown"
+25239246,"Cerebrovascular accident,Cerebral haemorrhage",serious,Yes,1970-01-01,united kingdom,"fatal,not recovered/not resolved/ongoing"
+25239411,"Hypothyroidism,Neutropenia,Fatigue,Abdominal pain,Diarrhoea,Nausea,Rash,Intentional product use issue",serious,Yes,1970-01-01,germany,"recovered/resolved,recovered/resolved,not recovered/not resolved/ongoing,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown"
+25241950,"Sleep disorder,Hypnopompic hallucination",serious,Yes,1970-01-01,IE,"recovering/resolving,recovered/resolved"
+25242442,"Hepatotoxicity,Acute kidney injury,Rhabdomyolysis,Drug interaction,Myopathy",serious,Yes,1970-01-01,spain,"unknown,recovering/resolving,recovering/resolving,unknown,unknown"
+25242443,Therapy partial responder,serious,Yes,1970-01-01,spain,unknown
+25243162,Syncope,serious,Yes,1970-01-01,italy,recovering/resolving
+25243204,"Arthritis reactive,Rash",serious,Yes,1970-01-01,united kingdom,"recovered/resolved,recovered/resolved"
+25243486,"Ventricular tachycardia,Torsade de pointes,Long QT syndrome,Electrocardiogram QT prolonged,Hypokalaemia,Syncope,Dizziness,Asthenia,Sinus rhythm,Ventricular arrhythmia",serious,Yes,1970-01-01,poland,"recovered/resolved with sequelae,recovered/resolved with sequelae,recovering/resolving,recovered/resolved with sequelae,recovering/resolving,recovering/resolving,recovering/resolving,recovering/resolving,recovered/resolved with sequelae,recovered/resolved with sequelae"
+25243980,"Somnolence,Disturbance in attention,Hyperglycaemia,Wrong patient received product",serious,Yes,1970-01-01,france,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25244377,"Suicide attempt,Hypotonia,Toxicity to various agents",serious,Yes,1970-01-01,poland,"recovering/resolving,recovering/resolving,recovering/resolving"
+25248790,"Cerebrovascular accident,Oedema peripheral,Pain,Micturition disorder,Sleep disorder,Fluid retention,Dizziness,Hypoaesthesia,Peripheral swelling,Joint swelling,Abdominal distension",serious,Yes,1970-01-01,spain,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25249931,"Toxicity to various agents,Interstitial lung disease,Respiratory failure,Oedema peripheral,Bronchitis,Adverse drug reaction",serious,Yes,1970-01-01,germany,"not recovered/not resolved/ongoing,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25250858,"Factor X deficiency,Drug ineffective",serious,Yes,1970-01-01,france,"unknown,unknown"
+25250922,"Alcoholism,Drug dependence,Somnolence,Sleep disorder,Speech disorder,Feeling drunk,Labelled drug-disease interaction issue,Product substitution issue",serious,Yes,1970-01-01,germany,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,unknown"
+25251152,"Chest discomfort,Chills,Hyperhidrosis,Headache",serious,Yes,1970-01-01,italy,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved"
+25254595,"Suicide attempt,Toxicity to various agents",serious,Yes,1970-01-01,poland,"unknown,unknown"
+26203219,"Shock haemorrhagic,Septic shock,Duodenal ulcer,Colitis,Acute kidney injury",serious,Yes,1970-01-01,eu,"recovered/resolved,recovered/resolved,recovered/resolved,recovered/resolved,not recovered/not resolved/ongoing"
+26203300,"Blood test abnormal,Confusional state,Dizziness",serious,Yes,1970-01-01,canada,"unknown,unknown,unknown"

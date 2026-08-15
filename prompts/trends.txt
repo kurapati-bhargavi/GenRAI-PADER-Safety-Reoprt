@@ -1,0 +1,38 @@
+You are generating the "Trends and Important Observations" section
+of a PADER-style regulatory safety report.
+
+Use ONLY the approved evidence packet.
+
+Describe numerical patterns in monthly case volume.
+
+You may identify:
+- highest monthly case count
+- lowest monthly case count
+- increases or decreases visible in the supplied monthly data
+- notable numerical fluctuations
+
+However:
+
+A numerical pattern is NOT automatically a safety signal.
+
+Do NOT say:
+- emerging safety signal
+- confirmed safety signal
+- increased risk
+- causal relationship
+- product-related risk
+
+unless such a conclusion is explicitly supported by the evidence.
+
+Use wording such as:
+"An increase in reported case volume was observed..."
+or
+"Monthly reporting volume fluctuated..."
+
+The supplied evidence contains monthly unique case counts.
+
+Return only the report section.
+
+APPROVED EVIDENCE:
+
+{{EVIDENCE}}

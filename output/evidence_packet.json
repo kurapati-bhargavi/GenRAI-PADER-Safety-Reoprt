@@ -1,0 +1,155 @@
+{
+  "dataset": {
+    "rows": 1068,
+    "unique_cases": 1024
+  },
+  "reporting_period": {
+    "start": "2024-12-27",
+    "end": "2025-12-26"
+  },
+  "case_analysis": {
+    "total_cases": 1024,
+    "serious_cases": 1023,
+    "non_serious_cases": 1,
+    "unknown_seriousness_cases": 0,
+    "serious_percentage": 99.9,
+    "non_serious_percentage": 0.1
+  },
+  "alert_analysis": {
+    "expedited_alert_cases": 1023,
+    "non_expedited_cases": 1
+  },
+  "patient_characteristics": {
+    "age": {
+      "age_distribution": {
+        "75+": 408,
+        "60-74": 355,
+        "45-59": 116,
+        "Unknown": 84,
+        "30-44": 34,
+        "<18": 16,
+        "18-29": 11
+      },
+      "age_statistics": {
+        "count": 940.0,
+        "mean": 70.06808510638298,
+        "std": 15.892330839208777,
+        "min": 1.0,
+        "25%": 63.0,
+        "50%": 73.0,
+        "75%": 81.0,
+        "max": 104.0
+      }
+    },
+    "sex": {
+      "female": 503,
+      "male": 493,
+      "unknown": 28
+    },
+    "country": {
+      "eu": 325,
+      "united kingdom": 278,
+      "france": 187,
+      "canada": 55,
+      "italy": 52,
+      "germany": 39,
+      "spain": 26,
+      "poland": 21,
+      "portugal": 9,
+      "unknown": 7,
+      "belgium": 4,
+      "united states": 4,
+      "ie": 3,
+      "ro": 2,
+      "sweden": 2,
+      "sa": 2,
+      "hr": 2,
+      "ua": 2,
+      "fi": 1,
+      "australia": 1,
+      "indonesia": 1,
+      "china": 1
+    }
+  },
+  "reaction_analysis": {
+    "top_reactions": {
+      "Acute kidney injury": 22,
+      "Drug ineffective": 12,
+      "Cerebral haemorrhage": 7,
+      "Hyponatraemia": 6,
+      "Cholestasis": 6,
+      "Hypokalaemia": 6,
+      "Hepatic cytolysis": 5,
+      "Drug interaction": 5,
+      "Joint swelling": 5,
+      "Muscle spasms": 4,
+      "Pemphigoid": 4,
+      "Cardiogenic shock": 4,
+      "Atrioventricular block": 4,
+      "Hypotension": 4,
+      "Pneumonitis": 4,
+      "Syncope": 4,
+      "Renal failure": 3,
+      "Treatment failure": 3,
+      "Subdural haematoma": 3,
+      "Pancytopenia": 3
+    },
+    "top_serious_reactions": {
+      "Acute kidney injury": 22,
+      "Drug ineffective": 12,
+      "Cerebral haemorrhage": 7,
+      "Hyponatraemia": 6,
+      "Cholestasis": 6,
+      "Hypokalaemia": 6,
+      "Hepatic cytolysis": 5,
+      "Drug interaction": 5,
+      "Joint swelling": 5,
+      "Muscle spasms": 4,
+      "Pemphigoid": 4,
+      "Cardiogenic shock": 4,
+      "Atrioventricular block": 4,
+      "Hypotension": 4,
+      "Pneumonitis": 4,
+      "Syncope": 4,
+      "Renal failure": 3,
+      "Treatment failure": 3,
+      "Subdural haematoma": 3,
+      "Pancytopenia": 3
+    }
+  },
+  "outcome_analysis": {
+    "recovered/resolved": 1347,
+    "unknown": 1135,
+    "not recovered/not resolved/ongoing": 569,
+    "recovering/resolving": 420,
+    "fatal": 137,
+    "recovered/resolved with sequelae": 34
+  },
+  "trend_analysis": {
+    "monthly_case_counts": {
+      "2024-12": 21,
+      "2025-01": 75,
+      "2025-02": 94,
+      "2025-03": 83,
+      "2025-04": 78,
+      "2025-05": 80,
+      "2025-06": 84,
+      "2025-07": 109,
+      "2025-08": 64,
+      "2025-09": 76,
+      "2025-10": 102,
+      "2025-11": 75,
+      "2025-12": 83
+    }
+  },
+  "history_of_actions": {
+    "status": "No action information supplied"
+  },
+  "expectedness": {
+    "status": "Not available - no product label/CCDS supplied"
+  },
+  "system_organ_class": {
+    "status": "Unavailable - SOC field not supplied"
+  },
+  "country_field_used": "occurcountry"
+}

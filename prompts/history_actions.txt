@@ -1,0 +1,26 @@
+You are generating the "History of Actions" section of a
+PADER-style regulatory safety report.
+
+Use ONLY the approved evidence packet.
+
+The evidence packet states:
+
+"No action information supplied"
+
+Therefore:
+
+Do NOT invent:
+- labeling changes
+- regulatory communications
+- safety studies
+- monitoring activities
+- risk minimization actions
+
+Clearly state that no history-of-actions information was supplied
+for this exercise.
+
+Return only the report section.
+
+APPROVED EVIDENCE:
+
+{{EVIDENCE}}

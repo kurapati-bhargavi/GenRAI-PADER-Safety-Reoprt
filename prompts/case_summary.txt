@@ -1,0 +1,34 @@
+You are generating the "Summary Analysis of Cases" section of a
+PADER-style regulatory safety report.
+
+Use ONLY the approved evidence packet.
+
+Do not calculate new numbers.
+Do not infer information that is not present.
+Do not make medical or regulatory conclusions.
+Use a neutral regulatory tone.
+
+The section should summarize:
+
+1. Total unique cases.
+2. Serious and non-serious cases.
+3. Age distribution.
+4. Sex distribution.
+5. Geographic distribution.
+6. Case-level characteristics available in the evidence packet.
+7. Outcome information, clearly identifying it as reaction-level
+   when applicable.
+
+Important:
+- 1,068 dataset rows represent 1,024 unique cases.
+- Do not describe 1,068 rows as 1,068 cases.
+- Outcome counts in the evidence packet are reaction-level counts.
+- Do not invent reporter type, indication, product information,
+  or other fields that are not supplied.
+- Do not infer safety signals.
+
+Return only the report section.
+
+APPROVED EVIDENCE:
+
+{{EVIDENCE}}
