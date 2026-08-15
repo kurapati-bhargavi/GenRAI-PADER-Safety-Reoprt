@@ -1,0 +1,301 @@
+# GenRAI — Version 1
+
+## AI-Assisted PADER-Style Safety Report Generation
+
+### 1. Version 1 Objective
+
+GenRAI Version 1 is a working prototype for transforming Individual Case Safety Report (ICSR) data into an evidence-grounded PADER-style safety report.
+
+The primary objective of V1 is to establish a reliable end-to-end reporting pipeline in which numerical analysis is performed deterministically and an LLM is used only for controlled narrative generation.
+
+---
+
+### 2. V1 Scope
+
+Version 1 implements the following pipeline:
+
+```text
+ICSR Dataset
+     │
+     ▼
+Data Loading
+     │
+     ▼
+Deterministic Analysis
+     │
+     ├── Case Listing
+     ├── Case-Level Summary
+     ├── Seriousness Analysis
+     ├── Patient Characteristics
+     ├── Geographic Distribution
+     ├── Reaction Analysis
+     ├── Reaction-Level Outcomes
+     └── Monthly Trends
+     │
+     ▼
+Evidence Packet
+     │
+     ▼
+Controlled Prompt Templates
+     │
+     ▼
+Gemini LLM
+     │
+     ▼
+PADER-Style Markdown Report
+     │
+     ▼
+PDF Report
+     │
+     ▼
+Human Review
+```
+
+---
+
+### 3. Implemented Components
+
+#### Data Analysis
+
+The V1 implementation loads the supplied ICSR dataset and performs deterministic analysis using Python.
+
+For the demonstration Bisoprolol dataset:
+
+* Dataset rows: 1,068
+* Unique safety-report cases: 1,024
+* Serious cases: 1,023
+* Non-serious cases: 1
+* Expedited/alert cases identified by the supplied dataset: 1,023
+* Non-expedited cases: 1
+
+The system distinguishes dataset rows from unique cases using the available case identifier.
+
+#### Case Listing
+
+A case listing is generated as:
+
+```text
+output/case_listing.csv
+```
+
+This preserves case-level traceability to the source dataset.
+
+#### Case Summary
+
+A case-level summary is generated as:
+
+```text
+output/case_summary.csv
+```
+
+This contains the deterministic case-level analytical results.
+
+#### Evidence Packet
+
+The deterministic results are consolidated into:
+
+```text
+output/evidence_packet.json
+```
+
+The evidence packet acts as the controlled source of numerical information for the LLM generation stage.
+
+#### LLM Narrative Generation
+
+V1 uses separate prompt templates for:
+
+* Narrative Summary
+* Summary Analysis of Cases
+* Reaction / Adverse Event Analysis
+* Serious Cases / 15-Day Alerts
+* Trends and Important Observations
+* History of Actions
+
+The prompts instruct the model to use only the supplied evidence and avoid unsupported medical, regulatory, causal, or safety conclusions.
+
+#### Report Generation
+
+The generated sections are combined into:
+
+```text
+output/final_pader.md
+```
+
+The report contains:
+
+1. Reporting Period
+2. Narrative Summary and Analysis
+3. Summary Analysis of Cases
+4. Reaction / Adverse Event Analysis
+5. Serious Cases / 15-Day Alerts
+6. Trends and Important Observations
+7. History of Actions
+8. Case Index / Listing
+9. Human Review
+
+#### PDF Generation
+
+The Markdown report is converted into:
+
+```text
+output/final_padder.pdf
+```
+
+The PDF represents the final generated draft for human review.
+
+---
+
+### 4. Evidence-Grounded AI Design
+
+A key design principle of V1 is the separation between deterministic computation and AI-generated narrative.
+
+```text
+Raw ICSR Data
+      ↓
+Python Deterministic Analysis
+      ↓
+Evidence Packet
+      ↓
+LLM
+      ↓
+Narrative Generation
+```
+
+The LLM is not responsible for calculating the core numerical statistics.
+
+This design reduces the risk of the model independently inventing or modifying analytical values.
+
+---
+
+### 5. Prompt Guardrails
+
+The V1 prompts explicitly instruct the LLM to:
+
+* Use only information in the evidence packet.
+* Not calculate new numerical values.
+* Not invent missing information.
+* Not infer System Organ Class when SOC data is unavailable.
+* Not determine expectedness when product label/CCDS information is unavailable.
+* Not invent safety actions or regulatory communications.
+* Not infer causal relationships.
+* Describe monthly trends as numerical observations.
+* Avoid unsupported safety-signal conclusions.
+* Clearly identify reaction-level outcome information.
+
+---
+
+### 6. Current V1 Limitations
+
+The following capabilities are **not implemented in Version 1**:
+
+* Interactive web dashboard
+* User interface
+* Real-time report editing interface
+* Automated human-review workflow
+* Automated MedDRA SOC mapping
+* Product label/CCDS integration
+* Automated regulatory submission
+* Multi-user authentication
+* Production database
+* Audit/version management interface
+
+These capabilities are candidates for future versions.
+
+---
+
+### 7. V1 User Experience
+
+Version 1 currently operates as a Python-based command-line workflow.
+
+The main execution stages are:
+
+```text
+python src/run_analysis.py
+```
+
+followed by:
+
+```text
+python src/generate_report.py
+```
+
+and PDF generation through the project's PDF-generation script.
+
+The generated files are stored in the `output/` directory.
+
+---
+
+### 8. V1 Deliverables
+
+The Version 1 implementation produces:
+
+```text
+output/
+├── case_listing.csv
+├── case_summary.csv
+├── evidence_packet.json
+├── final_pader.md
+└── final_padder.pdf
+```
+
+The repository also contains the source code and controlled prompt templates required to reproduce the workflow.
+
+---
+
+### 9. Human-in-the-Loop Principle
+
+GenRAI V1 is an AI-assisted reporting prototype and not an autonomous regulatory reporting system.
+
+The generated PADER-style report is explicitly treated as a draft.
+
+Human review is required to verify:
+
+* Analytical results
+* Case-level traceability
+* Narrative accuracy
+* Regulatory wording
+* Interpretation of trends
+* Data completeness
+
+No generated report should be considered a final regulatory submission without appropriate qualified review.
+
+---
+
+### 10. Future Version Direction
+
+Future versions can extend the V1 pipeline with an interactive dashboard and user interface.
+
+```text
+                 GenRAI V1
+                     │
+             Existing Pipeline
+                     │
+                     ▼
+        ┌────────────────────────┐
+        │     Future V2 UI       │
+        ├────────────────────────┤
+        │ Dataset Upload         │
+        │ Analysis Dashboard     │
+        │ Reaction Visualization │
+        │ Trend Charts           │
+        │ Report Preview         │
+        │ Human Review            │
+        │ PDF Export              │
+        └────────────────────────┘
+```
+
+The dashboard is therefore considered a **future enhancement**, rather than an implemented V1 feature.
+
+---
+
+## Version Status
+
+**Version:** 1.0
+
+**Status:** Working Prototype
+
+**Primary Focus:** Deterministic ICSR analysis + evidence-grounded AI narrative generation + PADER-style report/PDF generation
+
+**Dashboard/UI:** Not implemented in V1
+
+**Human Review:** Required
